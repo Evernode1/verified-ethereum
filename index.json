@@ -15,6 +15,23 @@
       "title": "leanVM's replay_unchecked returns what verify_execution returns on every proof verify_execution accepts; on a bad grinding nonce it diverges",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "40",
+        "initial_points": "1185",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1225",
+        "problem": "verified-ethereum",
+        "returned_points": "205",
+        "total_award_budgets": "111425",
+        "total_awarded": "111095",
+        "total_impact_points": "2459",
+        "total_initial_points": "108636",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20436",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-327-9404e24094fd-0a3f2bf5da63.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48261319373",
-      "updatedAt": "2026-12-09T09:02:58.775Z",
+      "updatedAt": "2026-12-09T09:03:04.479Z",
       "commentId": 7545511418,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-453-fc66c96cfac6-295b96d5450d",
