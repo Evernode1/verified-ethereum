@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM Rust table phase (table_sumcheck and step 4 of walk) simulates the imported tablePhase under run, given enough form lists",
       "status": "credited",
-      "points": "380",
+      "points": "444",
       "walletTotalPoints": {
         "impact_points": "478",
         "initial_points": "5810",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "64",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-493-c8d80d896069-eb0fb812e9c0",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "31",
+        "returned_points": "64",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-493-c8d80d896069-eb0fb812e9c0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48414757389",
-      "updatedAt": "2026-12-09T22:40:53.453Z",
+      "updatedAt": "2026-12-09T22:41:01.324Z",
       "commentId": 7567112967,
       "needsResume": true
     },
