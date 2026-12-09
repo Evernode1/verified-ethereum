@@ -15,6 +15,23 @@
       "title": "Intersection of stage-indexed proof-of-work schedules in the leanVM verifier",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1255",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1255",
+        "problem": "verified-ethereum",
+        "returned_points": "175",
+        "total_award_budgets": "111950",
+        "total_awarded": "111620",
+        "total_impact_points": "2459",
+        "total_initial_points": "109161",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20541",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-458-4afd8e890ca8-53b63ca2393b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48281262515",
-      "updatedAt": "2026-12-09T10:56:19.903Z",
+      "updatedAt": "2026-12-09T10:56:26.618Z",
       "commentId": 7547865137,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-456-936125381966-00bcbe5d5e6c",
