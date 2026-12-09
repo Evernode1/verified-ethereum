@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "An interactive error bound for leanVM's bus and table phases on unequal committed multisets",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-501-9b55704e9a7d-12eab825b6b8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48425329600",
-      "updatedAt": "2026-12-09T23:15:44.460Z",
+      "updatedAt": "2026-12-09T23:15:50.885Z",
       "commentId": 7568605000,
       "needsResume": true
     },
