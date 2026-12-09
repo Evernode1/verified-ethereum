@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Keccak GKR openings of q_keccak are sound: a false output or input claim survives keccakOpen's sumchecks for at most 12/2^128 and 20/2^128",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "260",
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9"
       ],
       "report": "reports/pr-460-c32d16aca7b9-3dd630d3f6a2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48289285592",
-      "updatedAt": "2026-12-09T11:35:51.122Z",
+      "updatedAt": "2026-12-09T11:35:57.739Z",
       "commentId": 7549156081,
       "needsResume": true
     },
