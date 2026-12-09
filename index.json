@@ -20,13 +20,30 @@
       "impactReserve": "240",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-497-ada4b884318f-e3bb88131ef5",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-486-6406b7cc5a74-a28913cda1bf",
+            "points": "80",
+            "reason_excerpt": "The downstream proof, pr-497, uses one conjunct of pr-486's ringSwitch_annexA_spec, ringTarget_add (F2-linearity of ringTarget in the slice list). It applies this in ringTarget_diff to rewrite the sum of two targets as the target of the slice difference s+s'. That use is real and verified in the proof body, and it is a necessary step. It is also routine, replaceable infrastructure. The downstream already derives its own closed form for ringTarget (ringTarget_eq), and additivity in s could be re-derived from that form using Frobenius additivity in characteristic 2. The harder mathematical conte",
+            "reason_hash": "a1de659fc5b0eb768afb2275cee9fb23493909a30d428e6e48efaddbbb2b0c80"
+          }
+        ],
+        "reason": "Only one dependency is eligible, pr-486, and it is used once as an F2-linearity lemma in the proof of pr-497. The use is verified and genuine but replaceable known infrastructure, so it gets one band. The remaining reserve is not spent. Identity and wallet arrangements played no role in this judgment."
+      },
       "dependencies": [
         "pr-486-6406b7cc5a74-a28913cda1bf"
       ],
       "report": "reports/pr-497-ada4b884318f-e3bb88131ef5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48414988478",
-      "updatedAt": "2026-12-09T22:53:43.592Z",
+      "updatedAt": "2026-12-09T22:53:52.200Z",
       "commentId": 7567143865,
       "needsResume": true
     },
