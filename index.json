@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-494-2c64554731cf-5b132eceb404",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-420-9f5fae56a03f-c34fe843e13e",
+            "points": "21",
+            "reason_excerpt": "Useful but replaceable infrastructure is substantively reused: the final-level model calls Gk.multilinear_eval, and its proof applies Gk.mle_eq to establish agreement with the Lean evaluation, Gk.scalars_len and Gk.sumcheck_len to discharge size obligations, and Gk.sim_req to connect rejection checks. These applications discharge concrete obligations rather than merely importing the artifact. However, the earlier record's principal GKR conformance result is passed through the premise-discarding helper uses; that occurrence supplies no substantive impact. The demonstrated helper reuse merits mo",
+            "reason_hash": "1fa1d382185a2c8192810dd3dd30ebc2ebde5943d3d74842d5f450440c673b06"
+          }
+        ],
+        "reason": "Allocate one band, paying 21 points from the existing 65-point reserve; return the remaining 44 points to the downstream contributor. The evidence supports useful helper reuse, but not unusually strong impact or substantive reliance on the earlier GKR result itself. Inherited dependencies, duplicated helper formalizations, and a proposed later bundle receive no separate or recursive credit. No circular attribution is demonstrated, and no additional award is justified by splitting the work. Identity arrangements do not affect this assessment. The downstream result's fixed total budget and exist"
+      },
       "dependencies": [
         "pr-420-9f5fae56a03f-c34fe843e13e"
       ],
       "report": "reports/pr-494-2c64554731cf-5b132eceb404.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48404793040",
-      "updatedAt": "2026-12-09T21:58:57.433Z",
+      "updatedAt": "2026-12-09T21:59:04.396Z",
       "commentId": 7566322789,
       "needsResume": true
     },
