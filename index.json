@@ -20,7 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-501-9b55704e9a7d-12eab825b6b8",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
+            "points": "21",
+            "reason_excerpt": "Useful known soundness infrastructure, not merely an import. The credited excerpt specifies 'Multi-round soundness of the pinned sumcheck verifier program' with adaptive interactive play. Downstream directly applies its bound to the four-round degree-two bytecode-share check, supplying the error coefficient 8. This is a distinct mathematical use beyond the other dependencies' reliance on its play semantics. Replacement would require another sumcheck soundness proof and transcript adapter; the evidence supports modest infrastructure impact, not discovery credit.",
+            "reason_hash": "0c8539bc3eb3106b70b26ab52cbb132a76ca6f9759ed6bb52c612bfb5ad1ff8f"
+          },
+          {
+            "band": 1,
+            "id": "pr-439-8dcab9d2c31a-0983b507aa61",
+            "points": "21",
+            "reason_excerpt": "The credited excerpt concerns 'the pinned bus GKR verifier program' under adaptive interactive play. Downstream applies its soundness theorem to three fixed committed leaf lists when push and pull products differ, obtaining the D^2+2 error term. Its transcript-shift and composition lemmas also accommodate the observed prefix. This discharges a separate GKR error branch rather than duplicating the bytecode or table bound. It is useful but replaceable known protocol-soundness infrastructure.",
+            "reason_hash": "11a9b5cabf0d12eb5b99eb4a8aaae647510517b90ffc5c34b5b9797aeb1ebfc6"
+          },
+          {
+            "band": 1,
+            "id": "pr-445-9a67a8b2f84f-6f7ccbdfd915",
+            "points": "21",
+            "reason_excerpt": "The credited excerpt identifies soundness for 'the pinned step 4 of the leanVM verifier, tablePhase' with committed rows and degree-at-most-two forms. Downstream establishes the column-match and degree premises and applies this result to a false bus total surviving the table continuation, supplying the separate 4+3*T error term. This is substantive direct reuse, but the evidence supports a modest award for replaceable known soundness infrastructure rather than discovery or exceptional impact.",
+            "reason_hash": "16687e6c94c11b45040884a31b726351b897909817938a6be240dbec36416a19"
+          }
+        ],
+        "reason": "The verified uses discharge three distinct error branches in the settled downstream theorem. The supplied evidence supports direct mathematical reuse, not citation-only credit, artificial subdivision, circular attribution, or duplicate payment for inherited dependencies. Each award is limited to band1 because these are reusable applications of known soundness infrastructure; verified use alone does not establish higher impact. Three bands allocate 63 points from the existing 65-point reserve, returning 2 points to the downstream contributor. The 260-point upfront payout remains unchanged, with"
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9",
         "pr-439-8dcab9d2c31a-0983b507aa61",
@@ -28,7 +59,7 @@
       ],
       "report": "reports/pr-501-9b55704e9a7d-12eab825b6b8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48425329600",
-      "updatedAt": "2026-12-09T23:22:48.260Z",
+      "updatedAt": "2026-12-09T23:22:55.225Z",
       "commentId": 7568605000,
       "needsResume": true
     },
