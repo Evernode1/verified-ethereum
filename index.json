@@ -15,15 +15,32 @@
       "title": "Exact new hash calls for a leanVM Merkle opening with an existing digest cache",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1405",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1405",
+        "problem": "verified-ethereum",
+        "returned_points": "205",
+        "total_award_budgets": "113425",
+        "total_awarded": "113095",
+        "total_impact_points": "2542",
+        "total_initial_points": "110553",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20753",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-396-7ba781809962-cc359b1819c8"
       ],
       "report": "reports/pr-480-60aee0c70d90-fbbafc1ce7d9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48358675026",
-      "updatedAt": "2026-12-09T17:43:07.547Z",
+      "updatedAt": "2026-12-09T17:43:15.183Z",
       "commentId": 7559494677,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-247-5de0ab532596-477c69902170",
