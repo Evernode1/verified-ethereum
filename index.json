@@ -15,13 +15,30 @@
       "title": "Exact padded-row normal form for the pinned LeanDA cell matrix",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "7375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "7375",
+        "problem": "verified-ethereum",
+        "returned_points": "1855",
+        "total_award_budgets": "111425",
+        "total_awarded": "111095",
+        "total_impact_points": "2459",
+        "total_initial_points": "108636",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20436",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-454-6101320f9f54-bbf0806080d0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48265471749",
-      "updatedAt": "2026-12-09T09:24:40.346Z",
+      "updatedAt": "2026-12-09T09:24:48.346Z",
       "commentId": 7545708307,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-450-706e3bb13fd5-239c8b6a7b40",
