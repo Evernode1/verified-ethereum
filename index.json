@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact new hash calls for a leanVM Merkle opening with an existing digest cache",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-480-60aee0c70d90-fbbafc1ce7d9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48358675026",
-      "updatedAt": "2026-12-09T17:43:01.844Z",
+      "updatedAt": "2026-12-09T17:43:07.547Z",
       "commentId": 7559494677,
       "needsResume": true
     },
