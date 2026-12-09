@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM ring switching is sound, exactly: unequal slice claims give equal ringTarget on at most 2/|E| - 1/|E|^2 of the challenges, attained",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-486-6406b7cc5a74-a28913cda1bf"
+      ],
       "report": "reports/pr-497-ada4b884318f-e3bb88131ef5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48414988478",
-      "updatedAt": "2026-12-09T22:44:21.276Z",
+      "updatedAt": "2026-12-09T22:44:27.535Z",
       "commentId": 7567143865,
       "needsResume": true
     },
