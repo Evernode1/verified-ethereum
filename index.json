@@ -15,13 +15,30 @@
       "title": "leanVM: the stable prover's Dense WHIR fold matches the direct folded lanes",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "800",
+        "problem": "verified-ethereum",
+        "returned_points": "160",
+        "total_award_budgets": "111575",
+        "total_awarded": "111245",
+        "total_impact_points": "2459",
+        "total_initial_points": "108786",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20466",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-449-8be0b599620a-f0d6d0e4499f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48272535763",
-      "updatedAt": "2026-12-09T10:07:13.366Z",
+      "updatedAt": "2026-12-09T10:07:20.863Z",
       "commentId": 7544213464,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-457-10d536268ef1-72c7e8474b72",
