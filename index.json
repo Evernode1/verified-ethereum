@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust build_layout equals the imported buildLayout on six row counts, and the layout it builds meets the four index conditions of verify_bus_balance",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-492-389ecc368e84-6da4968b94f3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48404584421",
-      "updatedAt": "2026-12-09T21:21:43.948Z",
+      "updatedAt": "2026-12-09T21:21:51.347Z",
       "commentId": 7565736757,
       "needsResume": true
     },
