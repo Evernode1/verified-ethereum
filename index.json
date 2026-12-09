@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-492-389ecc368e84-6da4968b94f3",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-446-f9374442d19d-104a36335ee9",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof establishes the earlier theorem's layout conditions with c_wf, applies the earlier result to mkL, and rewrites with hw to obtain the bus-balance simulation conclusion. It also uses the earlier stack-offset, logarithm and bus-layout lemmas in layout correspondence and bounds. Replacing this dependency would require reconstructing the implementation-to-specification simulation, not merely replacing a standard utility. The conditional bus theorem and the subsequent proof that constructed layouts satisfy its conditions are meani",
+            "reason_hash": "aee6729f536ba5c94b2a3df2d3568548ce01ec245247892ef3f07dffe6d3d672"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. The concrete theorem application supports substantive impact, but this single demonstrated composition does not justify unusually strong band3 impact. The unused theorem argument introduced through uses is not itself credited. No separate discovery credit is assigned to known arithmetic infrastructure, and no circular attribution is evidenced. The remaining 33 points return to the downstream contributor; the upfront payout remains unchanged and no recursive allocation is made."
+      },
       "dependencies": [
         "pr-446-f9374442d19d-104a36335ee9"
       ],
       "report": "reports/pr-492-389ecc368e84-6da4968b94f3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48404584421",
-      "updatedAt": "2026-12-09T21:28:18.235Z",
+      "updatedAt": "2026-12-09T21:28:27.161Z",
       "commentId": 7565736757,
       "needsResume": true
     },
