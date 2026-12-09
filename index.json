@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pointer-width independence of checked byte windows in the pinned leanVM wire reader",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-329-b8935b349bce-2cbcb6eb0ca4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48338781776",
-      "updatedAt": "2026-12-09T16:27:11.960Z",
+      "updatedAt": "2026-12-09T16:27:18.304Z",
       "commentId": 7557492929,
       "needsResume": true
     },
