@@ -15,13 +15,30 @@
       "title": "leanPCS/WHIR k-fold coset query-index bijection",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "113750",
+        "total_awarded": "113420",
+        "total_impact_points": "2584",
+        "total_initial_points": "110836",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20776",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-479-ee26bedde24e-6f5bdc70423a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48371207044",
-      "updatedAt": "2026-12-09T18:29:36.705Z",
+      "updatedAt": "2026-12-09T18:29:43.572Z",
       "commentId": 7561181743,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
