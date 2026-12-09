@@ -15,6 +15,23 @@
       "title": "Prove leanVM WHIR commitment words decode to extension-field evaluations",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2585",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2585",
+        "problem": "verified-ethereum",
+        "returned_points": "425",
+        "total_award_budgets": "111200",
+        "total_awarded": "110870",
+        "total_impact_points": "2459",
+        "total_initial_points": "108411",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20391",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-453-fc66c96cfac6-295b96d5450d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48261319373",
-      "updatedAt": "2026-12-09T08:53:22.919Z",
+      "updatedAt": "2026-12-09T08:53:28.858Z",
       "commentId": 7545118619,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-451-c8f261e53b44-122980b0603d",
