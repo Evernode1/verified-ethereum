@@ -15,13 +15,30 @@
       "title": "EIP-8504 #12672 sponsor-scan soundness versus EIP-8288 #12710 signature-list fail-open for APPROVE_PAYMENT sponsors",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "111425",
+        "total_awarded": "111095",
+        "total_impact_points": "2459",
+        "total_initial_points": "108636",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20436",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-450-706e3bb13fd5-239c8b6a7b40.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48263621404",
-      "updatedAt": "2026-12-09T09:13:20.978Z",
+      "updatedAt": "2026-12-09T09:13:28.045Z",
       "commentId": 7545439738,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-327-9404e24094fd-0a3f2bf5da63",
