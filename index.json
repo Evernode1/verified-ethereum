@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM JUMP zerocheck and table phase bound for correct returned column evaluations",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "51",
         "initial_points": "17872",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-477-0970b11e9067-c7cae27350c7",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-477-0970b11e9067-c7cae27350c7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48345820232",
-      "updatedAt": "2026-12-09T17:20:34.688Z",
+      "updatedAt": "2026-12-09T17:20:42.307Z",
       "commentId": 7557616467,
       "needsResume": true
     },
