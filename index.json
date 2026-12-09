@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-460-c32d16aca7b9-3dd630d3f6a2",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
+            "points": "21",
+            "reason_excerpt": "Useful, substantive reuse of known infrastructure. The eligible excerpt establishes multi-round soundness for the pinned sumcheck verifier under adaptive-prover play semantics. The downstream proof applies that bound to both slot openings and the input opening's four-variable instance sumcheck, using play_bind and play_round in execution lemmas. This supplies actual soundness bounds, not merely citations or imports. Nevertheless, generic sumcheck soundness is established mathematics and replaceable infrastructure; the Keccak-specific degree proofs, transcript shifting and split-tape compositio",
+            "reason_hash": "08812fa1024c929b4d4c6801e05e071fffe38d7f0d0c5ae5de0040d2fddaa70c"
+          }
+        ],
+        "reason": "Allocate one band, paying 21 points from the existing 65-point reserve; return the remaining 44 points to the downstream contributor. The verified mathematical use supports a modest infrastructure award, but does not demonstrate unusually strong impact or justify spending additional bands. The evidence shows a reusable general theorem followed by a distinct Keccak application, not circular attribution or artificial splitting. Repeated applications are counted together rather than duplicated. The existing 260-point upfront payout remains unchanged; no new points or recursive awards are created."
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9"
       ],
       "report": "reports/pr-460-c32d16aca7b9-3dd630d3f6a2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48289285592",
-      "updatedAt": "2026-12-09T11:37:57.671Z",
+      "updatedAt": "2026-12-09T11:38:06.119Z",
       "commentId": 7549156081,
       "needsResume": true
     },
