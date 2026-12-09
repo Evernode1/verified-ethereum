@@ -15,6 +15,23 @@
       "title": "Formal (leanVM Multilinear): eqKernel, multilinearEval, paddingWeight suffix lemma, indexMle MLE, and polyEval soundness",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "700",
+        "problem": "verified-ethereum",
+        "returned_points": "140",
+        "total_award_budgets": "114925",
+        "total_awarded": "114595",
+        "total_impact_points": "2646",
+        "total_initial_points": "111949",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20949",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-489-f533a93c0958-17905f019a9a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48404793040",
-      "updatedAt": "2026-12-09T21:44:39.438Z",
+      "updatedAt": "2026-12-09T21:44:45.586Z",
       "commentId": 7565764747,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
