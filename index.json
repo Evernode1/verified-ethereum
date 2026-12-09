@@ -15,6 +15,23 @@
       "title": "leanVM Annex-A Ring Switching: exact Frobenius-sum decomposition, W(u) = Phi(eq(r, u)) hypercube soundness, and F_2-linearity over Statement.Verifier.RingSwitch",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "verified-ethereum",
+        "returned_points": "95",
+        "total_award_budgets": "114225",
+        "total_awarded": "113895",
+        "total_impact_points": "2584",
+        "total_initial_points": "111311",
+        "total_note_points": "11700",
+        "total_reserved_points": "330",
+        "total_returned_points": "20871",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-486-6406b7cc5a74-a28913cda1bf.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48387430217",
-      "updatedAt": "2026-12-09T19:54:17.310Z",
+      "updatedAt": "2026-12-09T19:54:24.366Z",
       "commentId": 7563249176,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
