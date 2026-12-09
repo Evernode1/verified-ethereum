@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM JUMP zerocheck and table phase bound for correct returned column evaluations",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-445-9a67a8b2f84f-6f7ccbdfd915"
       ],
       "report": "reports/pr-477-0970b11e9067-c7cae27350c7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48345820232",
-      "updatedAt": "2026-12-09T17:03:32.350Z",
+      "updatedAt": "2026-12-09T17:03:39.898Z",
       "commentId": 7557616467,
       "needsResume": true
     },
