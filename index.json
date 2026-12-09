@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust verify_whir fold rounds and final level simulate the imported whirLevels on one level, with the row helpers",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-494-2c64554731cf-5b132eceb404.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48404793040",
-      "updatedAt": "2026-12-09T21:51:11.731Z",
+      "updatedAt": "2026-12-09T21:51:19.394Z",
       "commentId": 7566322789,
       "needsResume": true
     },
