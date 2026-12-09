@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-493-c8d80d896069-eb0fb812e9c0",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-420-9f5fae56a03f-c34fe843e13e",
+            "points": "31",
+            "reason_excerpt": "The downstream proof substantively reuses the artifact's checked dot-product model and dot_eq theorem: term_eq uses them to identify terminal constraint/form sums with the specification, and phase_ok uses the length check to establish that an Ok requires three totals. Its sumcheck_len and scalars_len facts also establish evaluation-point and row shapes. These are useful but replaceable verification infrastructure, not a demonstrated reuse of the earlier grand-product GKR result. The explicit uses @Gk.result wrapper adds no mathematical support because uses discards that argument. This supports",
+            "reason_hash": "8ab96317779d5bb535d494b9d67035d36683f2c2537f8cf67519f21693bde014"
+          }
+        ],
+        "reason": "Allocate one band, paying 31 points from the existing 95-point reserve; return the remaining 64 points to the downstream contributor. The concrete helper reuse supports modest impact, but neither the nominal use of the GKR result nor inherited transcript machinery warrants additional credit or separate transitive awards. The evidence does not establish unusually strong impact, circular attribution, or an artificial split that defeats this limited infrastructure award. The upfront payout remains unchanged, with no new points or recursive propagation."
+      },
       "dependencies": [
         "pr-420-9f5fae56a03f-c34fe843e13e"
       ],
       "report": "reports/pr-493-c8d80d896069-eb0fb812e9c0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48414757389",
-      "updatedAt": "2026-12-09T22:30:03.326Z",
+      "updatedAt": "2026-12-09T22:30:11.717Z",
       "commentId": 7567112967,
       "needsResume": true
     },
