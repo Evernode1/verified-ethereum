@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-477-0970b11e9067-c7cae27350c7",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-445-9a67a8b2f84f-6f7ccbdfd915",
+            "points": "62",
+            "reason_excerpt": "The downstream proof applies the verified table-phase soundness theorem to the bus result, shifting the prover to the table phase's transcript position. After establishing the nonzero JUMP constraint sum and the height and degree hypotheses, this application supplies the 4+3n term in the final bound. This is substantive reuse of a protocol-specific quantitative result, not merely an import or citation; replacing it would require re-proving the table-phase bound. The downstream contribution adds the zerocheck and bus-walk connection, so the evidence supports a genuine composition rather than du",
+            "reason_hash": "9fa7947c4c1fa2627c9100afd84d35868e922e66cb3897f14528b91538c74815"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. The demonstrated reuse exceeds routine infrastructure, but does not establish unusually strong impact warranting band3. No circular attribution is evidenced, and no separate credit is assigned to inherited infrastructure or known mathematical ideas. The remaining 33 points return to the downstream contributor; the upfront payout remains unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-445-9a67a8b2f84f-6f7ccbdfd915"
       ],
       "report": "reports/pr-477-0970b11e9067-c7cae27350c7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48345820232",
-      "updatedAt": "2026-12-09T17:06:54.108Z",
+      "updatedAt": "2026-12-09T17:07:02.796Z",
       "commentId": 7557616467,
       "needsResume": true
     },
