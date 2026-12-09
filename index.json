@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-446-f9374442d19d-104a36335ee9",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-420-9f5fae56a03f-c34fe843e13e",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the earlier theorem relates the Rust grand-product GKR verifier to the unchanged imported Lean program under run, without restrictions on depth, proof bytes or permutation. The downstream proof applies this simulation at its actual GKR call, together with output-length guarantees needed for subsequent indexing. Replacing it would require proving the subprotocol's conformance, not merely substituting a standard helper. Although submitted as the first of two planned parts, it establishes a distinct subprotocol theorem rather than an artificial fra",
+            "reason_hash": "65f6d42700d51bd0cdeaf0990d077f52a81ca4e0e2daccc4b3bc4a2ea4239c2b"
+          }
+        ],
+        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve; return the remaining 23 points to the downstream contributor. The verified use closes a substantive component of the downstream simulation. There is no evidence of circular attribution, and no separate credit is assigned to inherited transcript results or routine helper equations. The demonstrated impact supports band2, but not the unusually strong impact required for band3. The existing 260-point upfront payout remains unchanged, with no new issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-420-9f5fae56a03f-c34fe843e13e"
       ],
       "report": "reports/pr-446-f9374442d19d-104a36335ee9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48358675026",
-      "updatedAt": "2026-12-09T17:55:41.664Z",
+      "updatedAt": "2026-12-09T17:55:49.355Z",
       "commentId": 7559767332,
       "needsResume": true
     },
