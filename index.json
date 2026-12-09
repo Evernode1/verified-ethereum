@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM Rust verify_whir fold rounds and final level simulate the imported whirLevels on one level, with the row helpers",
       "status": "credited",
-      "points": "260",
+      "points": "304",
       "walletTotalPoints": {
         "impact_points": "457",
         "initial_points": "5386",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "44",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-494-2c64554731cf-5b132eceb404",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "21",
+        "returned_points": "44",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-494-2c64554731cf-5b132eceb404.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48408948879",
-      "updatedAt": "2026-12-09T22:03:41.262Z",
+      "updatedAt": "2026-12-09T22:03:48.991Z",
       "commentId": 7566322789,
       "needsResume": true
     },
