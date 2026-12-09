@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-497-ada4b884318f-e3bb88131ef5",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 497,
+      "head": "ada4b884318f58be045596f7e9f09914bebd0f19",
+      "wallet": "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2",
+      "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1",
+      "protocolCommit": "18e5ad97b9a5085442fc4f6fd7dc2630a5edb32d",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM ring switching is sound, exactly: unequal slice claims give equal ringTarget on at most 2/|E| - 1/|E|^2 of the challenges, attained",
+      "status": "credited",
+      "points": "960",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "960",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "960",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "117150",
+        "total_awarded": "116580",
+        "total_impact_points": "2698",
+        "total_initial_points": "113882",
+        "total_note_points": "11700",
+        "total_reserved_points": "570",
+        "total_returned_points": "21102",
+        "transferable": false
+      },
+      "awardBudget": "1200",
+      "initialPaid": "960",
+      "impactReserve": "240",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-497-ada4b884318f-e3bb88131ef5",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-486-6406b7cc5a74-a28913cda1bf",
+            "points": "80",
+            "reason_excerpt": "The downstream proof, pr-497, uses one conjunct of pr-486's ringSwitch_annexA_spec, ringTarget_add (F2-linearity of ringTarget in the slice list). It applies this in ringTarget_diff to rewrite the sum of two targets as the target of the slice difference s+s'. That use is real and verified in the proof body, and it is a necessary step. It is also routine, replaceable infrastructure. The downstream already derives its own closed form for ringTarget (ringTarget_eq), and additivity in s could be re-derived from that form using Frobenius additivity in characteristic 2. The harder mathematical conte",
+            "reason_hash": "a1de659fc5b0eb768afb2275cee9fb23493909a30d428e6e48efaddbbb2b0c80"
+          }
+        ],
+        "reason": "Only one dependency is eligible, pr-486, and it is used once as an F2-linearity lemma in the proof of pr-497. The use is verified and genuine but replaceable known infrastructure, so it gets one band. The remaining reserve is not spent. Identity and wallet arrangements played no role in this judgment."
+      },
+      "dependencies": [
+        "pr-486-6406b7cc5a74-a28913cda1bf"
+      ],
+      "report": "reports/pr-497-ada4b884318f-e3bb88131ef5.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48425329600",
+      "updatedAt": "2026-12-09T23:23:31.612Z",
+      "commentId": 7567143865,
+      "needsResume": true
+    },
+    {
       "id": "pr-501-9b55704e9a7d-12eab825b6b8",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -125,70 +189,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48414988478",
       "updatedAt": "2026-12-09T22:54:45.922Z",
       "commentId": 7513135898,
-      "needsResume": true
-    },
-    {
-      "id": "pr-497-ada4b884318f-e3bb88131ef5",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 497,
-      "head": "ada4b884318f58be045596f7e9f09914bebd0f19",
-      "wallet": "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2",
-      "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1",
-      "protocolCommit": "18e5ad97b9a5085442fc4f6fd7dc2630a5edb32d",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM ring switching is sound, exactly: unequal slice claims give equal ringTarget on at most 2/|E| - 1/|E|^2 of the challenges, attained",
-      "status": "credited",
-      "points": "960",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "960",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "960",
-        "problem": "verified-ethereum",
-        "returned_points": "0",
-        "total_award_budgets": "117150",
-        "total_awarded": "116580",
-        "total_impact_points": "2698",
-        "total_initial_points": "113882",
-        "total_note_points": "11700",
-        "total_reserved_points": "570",
-        "total_returned_points": "21102",
-        "transferable": false
-      },
-      "awardBudget": "1200",
-      "initialPaid": "960",
-      "impactReserve": "240",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-497-ada4b884318f-e3bb88131ef5",
-        "status": "provisional",
-        "budget": 240,
-        "band_points": 80,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-486-6406b7cc5a74-a28913cda1bf",
-            "points": "80",
-            "reason_excerpt": "The downstream proof, pr-497, uses one conjunct of pr-486's ringSwitch_annexA_spec, ringTarget_add (F2-linearity of ringTarget in the slice list). It applies this in ringTarget_diff to rewrite the sum of two targets as the target of the slice difference s+s'. That use is real and verified in the proof body, and it is a necessary step. It is also routine, replaceable infrastructure. The downstream already derives its own closed form for ringTarget (ringTarget_eq), and additivity in s could be re-derived from that form using Frobenius additivity in characteristic 2. The harder mathematical conte",
-            "reason_hash": "a1de659fc5b0eb768afb2275cee9fb23493909a30d428e6e48efaddbbb2b0c80"
-          }
-        ],
-        "reason": "Only one dependency is eligible, pr-486, and it is used once as an F2-linearity lemma in the proof of pr-497. The use is verified and genuine but replaceable known infrastructure, so it gets one band. The remaining reserve is not spent. Identity and wallet arrangements played no role in this judgment."
-      },
-      "dependencies": [
-        "pr-486-6406b7cc5a74-a28913cda1bf"
-      ],
-      "report": "reports/pr-497-ada4b884318f-e3bb88131ef5.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48414988478",
-      "updatedAt": "2026-12-09T22:54:13.830Z",
-      "commentId": 7567143865,
       "needsResume": true
     },
     {
