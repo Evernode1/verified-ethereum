@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM's Keccak reduction and ring switching are sound for the committed q_keccak column: a false output lane survives with probability at most (24k+1012)/2^128",
       "status": "credited",
-      "points": "520",
+      "points": "521",
       "walletTotalPoints": {
         "impact_points": "240",
         "initial_points": "3133",
@@ -35,15 +35,15 @@
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "1",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-544-d7833b037c94-b49c8a3a5f5b",
-        "status": "provisional",
+        "status": "settled",
         "budget": 130,
         "band_points": 43,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "129",
+        "returned_points": "1",
         "allocations": [
           {
             "band": 2,
@@ -72,7 +72,7 @@
       ],
       "report": "reports/pr-544-d7833b037c94-b49c8a3a5f5b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48478502972",
-      "updatedAt": "2026-12-10T06:49:32.360Z",
+      "updatedAt": "2026-12-10T06:49:39.845Z",
       "commentId": 7575983509,
       "needsResume": true
     },
