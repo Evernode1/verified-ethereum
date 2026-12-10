@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's ring switching is complete on the stack: the honest ring-switching claim holds of the committed q_keccak block for every map",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-486-6406b7cc5a74-a28913cda1bf"
+      ],
       "report": "reports/pr-586-80b36fe777ae-41c032ea4297.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48579648027",
-      "updatedAt": "2026-12-10T15:37:56.075Z",
+      "updatedAt": "2026-12-10T15:38:02.229Z",
       "commentId": 7590941885,
       "needsResume": true
     },
