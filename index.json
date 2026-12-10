@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's honest WHIR level gluing is the verifier's glueLevel: prover query table = inducedWeight, OOD answer = multilinear value, claim invariant kept",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-391-ff0054499c57-824cd2aa2acf"
+      ],
       "report": "reports/pr-511-2e0f747d53a2-fdf34135bb49.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48453293139",
-      "updatedAt": "2026-12-10T02:24:07.806Z",
+      "updatedAt": "2026-12-10T02:24:14.108Z",
       "commentId": 7572456885,
       "needsResume": true
     },
