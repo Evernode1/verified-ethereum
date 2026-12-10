@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's WHIR final-level query check is sound: a final message off the committed word on a set B passes with probability at most (1-|B|/2^depth)^count",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-543-9bef7907e210-6c022bf55bb8",
+        "pr-553-24fac59a467b-59a9041225f8"
+      ],
       "report": "reports/pr-565-3c7074914857-ef9946201211.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48498693989",
-      "updatedAt": "2026-12-10T08:22:06.830Z",
+      "updatedAt": "2026-12-10T08:22:12.143Z",
       "commentId": 7579437308,
       "needsResume": true
     },
