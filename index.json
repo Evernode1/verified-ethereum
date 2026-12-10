@@ -15,6 +15,23 @@
       "title": "leanVM verifyKeccak opens q_keccak completely: beside the honest keccakProve, both keccakOpen openings accept a true layer claim and return true claims",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "43",
+        "initial_points": "7031",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7074",
+        "problem": "verified-ethereum",
+        "returned_points": "1191",
+        "total_award_budgets": "141250",
+        "total_awarded": "140415",
+        "total_impact_points": "4185",
+        "total_initial_points": "136230",
+        "total_note_points": "11700",
+        "total_reserved_points": "835",
+        "total_returned_points": "24170",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-532-573235dcb29a-303c02fd2b7e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48610226191",
-      "updatedAt": "2026-12-10T19:47:34.672Z",
+      "updatedAt": "2026-12-10T19:47:41.077Z",
       "commentId": 7596755082,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
