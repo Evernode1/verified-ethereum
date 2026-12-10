@@ -13,13 +13,18 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust verify_execution (walk) accepts exactly when the imported verifyWith accepts, every sub-verifier a proved result",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-430-d7dffe1a07c8-bbd429b2ef12",
+        "pr-492-389ecc368e84-6da4968b94f3",
+        "pr-493-c8d80d896069-eb0fb812e9c0",
+        "pr-505-2b2bbf1e224b-3dd845b2c379"
+      ],
       "report": "reports/pr-519-94234e3d7964-10ff0d2b4960.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48597607081",
-      "updatedAt": "2026-12-10T17:47:51.051Z",
+      "updatedAt": "2026-12-10T17:47:56.907Z",
       "commentId": 7593003470,
       "needsResume": true
     },
