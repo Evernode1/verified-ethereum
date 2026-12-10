@@ -15,6 +15,23 @@
       "title": "leanVM's honest pruned Merkle opening is complete byte for byte: openWith accepts the Lean prover's openingBytes and returns its committed rows",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3814",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3814",
+        "problem": "verified-ethereum",
+        "returned_points": "674",
+        "total_award_budgets": "125225",
+        "total_awarded": "124800",
+        "total_impact_points": "3454",
+        "total_initial_points": "121346",
+        "total_note_points": "11700",
+        "total_reserved_points": "425",
+        "total_returned_points": "22106",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-516-420ae6cd6ed6-9c0b390b8815.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48470284121",
-      "updatedAt": "2026-12-10T04:43:13.213Z",
+      "updatedAt": "2026-12-10T04:43:18.606Z",
       "commentId": 7574770010,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
