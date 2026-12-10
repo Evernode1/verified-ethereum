@@ -15,6 +15,23 @@
       "title": "Exact inverse-image fiber counts for leanVM ring-switch coefficient tables",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1900",
+        "problem": "verified-ethereum",
+        "returned_points": "380",
+        "total_award_budgets": "135150",
+        "total_awarded": "134520",
+        "total_impact_points": "3850",
+        "total_initial_points": "130670",
+        "total_note_points": "11700",
+        "total_reserved_points": "630",
+        "total_returned_points": "23490",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-574-c4b6905aed02-33b1f9bf3530.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48543303027",
-      "updatedAt": "2026-12-10T12:41:09.977Z",
+      "updatedAt": "2026-12-10T12:41:15.812Z",
       "commentId": 7585558425,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-573-c17d7d118648-a24db5bf6a22",
