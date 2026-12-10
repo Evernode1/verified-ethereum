@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-586-80b36fe777ae-41c032ea4297",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-486-6406b7cc5a74-a28913cda1bf",
+            "points": "62",
+            "reason_excerpt": "Substantive, protocol-specific reuse: the downstream proof invokes the exact earlier artifact for ringPsi additivity and zero preservation in phi_add and phi_zero, and for the hypercube weight identity in weight_phi. These feed honest_target, which identifies the honest ringTarget with the weighted committed column, and ultimately ring_claim_holds. Replacing this dependency would require reproving the verifier-specific weight identity, not merely substituting routine library infrastructure. This supports band2 formalization impact, not discovery credit for the underlying algebra.",
+            "reason_hash": "a2c7485d4871c156f919094880a1430ef15a8c667bd54bb025a8d5b06290b668"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; the remaining 33 points return to the downstream contributor, with the upfront payout unchanged. The evidence establishes a concrete mathematical bridge used in the settled completeness proof, rather than citation-only or import-only use. Count the related uses of this single dependency together, without duplicate awards. No circular attribution or artificial splitting is demonstrated. The evidence does not establish unusually strong impact warranting band3, so the remaining band is unallocated."
+      },
       "dependencies": [
         "pr-486-6406b7cc5a74-a28913cda1bf"
       ],
       "report": "reports/pr-586-80b36fe777ae-41c032ea4297.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48579648027",
-      "updatedAt": "2026-12-10T15:48:00.571Z",
+      "updatedAt": "2026-12-10T15:48:13.431Z",
       "commentId": 7590941885,
       "needsResume": true
     },
