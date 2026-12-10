@@ -20,7 +20,31 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-529-586b6784da38-2d1e8aa286cc",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-500-edb99b5c3081-eb075a842ee0",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of specialized layer algebra, not merely the soundness theorem or an import. The verified downstream proof identifies the executable prover's gCoeffs with this artifact's honest polynomial and its tables with T, g1 and g2; it then uses step1_honest, cubeSum_g2 and next_value to establish acceptance and truth of the returned claim. Replacing this material would require reconstructing the central Keccak polynomial and claim-transition arguments. This rewards demonstrated formal reuse, not discovery of previously unknown mathematics.",
+            "reason_hash": "bf4088c4c505da4cdb8b59178cf8a1708af041b983e4e833dfcd34979fc5edc1"
+          },
+          {
+            "band": 1,
+            "id": "pr-506-739a307a630d-6c3e8ff4b633",
+            "points": "31",
+            "reason_excerpt": "Useful infrastructure beyond shared notation: the downstream proof uses lin_adjoint to discharge next_value's adjointness obligation and outBit_round to connect the polynomial step to the pinned Keccak round, alongside stAfter-based semantics for the twelve-layer induction. This warrants modest credit for concrete semantic and algebraic bridges. No separate credit is given merely for being the soundness counterpart, and the layer algebra already credited to PR 500 is not counted again.",
+            "reason_hash": "0c891cf87c11e5ea913c738ba70c6bb29c00dc1df6896c3588f2ef2c3ee2d60d"
+          }
+        ],
+        "reason": "Allocate three bands total: 93 points from the existing 95-point reserve, returning 2 points to the downstream contributor and leaving the 380-point upfront payout unchanged. PR 427's cubeSum, wt and elementary evaluation identities support the generic sumcheck invariant, but are replaceable known infrastructure; the final reference to sumcheck_sound does not independently justify an award. Within the global ceiling, the stronger demonstrated uses receive priority. The credited uses perform distinct mathematical roles rather than earning separate awards for imports, repeated layer applications"
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9",
         "pr-500-edb99b5c3081-eb075a842ee0",
@@ -28,7 +52,7 @@
       ],
       "report": "reports/pr-529-586b6784da38-2d1e8aa286cc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48600142779",
-      "updatedAt": "2026-12-10T18:33:52.103Z",
+      "updatedAt": "2026-12-10T18:33:58.140Z",
       "commentId": 7595241294,
       "needsResume": true
     },
