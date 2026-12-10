@@ -15,6 +15,23 @@
       "title": "Exact challenge counts for dyadically spaced discrepancies in leanVM WHIR gluing",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "186",
+        "initial_points": "20092",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "20278",
+        "problem": "verified-ethereum",
+        "returned_points": "6392",
+        "total_award_budgets": "131075",
+        "total_awarded": "130545",
+        "total_impact_points": "3598",
+        "total_initial_points": "126947",
+        "total_note_points": "11700",
+        "total_reserved_points": "530",
+        "total_returned_points": "23027",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-568-4b92753d3f86-04a4d8431dcb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48505439214",
-      "updatedAt": "2026-12-10T09:09:27.467Z",
+      "updatedAt": "2026-12-10T09:09:33.283Z",
       "commentId": 7580064221,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-559-46b1c7b6ee52-dca7dde322bd",
