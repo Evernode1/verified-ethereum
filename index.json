@@ -15,6 +15,23 @@
       "title": "The one-fiber of leanVM paddingWeight uniquely determines the active-row cutoff",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2650",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2650",
+        "problem": "verified-ethereum",
+        "returned_points": "530",
+        "total_award_budgets": "137825",
+        "total_awarded": "137195",
+        "total_impact_points": "3912",
+        "total_initial_points": "133283",
+        "total_note_points": "11700",
+        "total_reserved_points": "630",
+        "total_returned_points": "23963",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-587-f0c4d157941e-1453ca78fec2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48585609714",
-      "updatedAt": "2026-12-10T16:14:36.787Z",
+      "updatedAt": "2026-12-10T16:14:42.601Z",
       "commentId": 7591788824,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
