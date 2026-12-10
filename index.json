@@ -15,6 +15,23 @@
       "title": "leanVM Rust aggregate_deferred_claims (aggregation prover's batching): imported batchWith accepts its hints iff its final assertion passes, deferring its claim",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "669",
+        "initial_points": "8489",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "9158",
+        "problem": "verified-ethereum",
+        "returned_points": "869",
+        "total_award_budgets": "131400",
+        "total_awarded": "130900",
+        "total_impact_points": "3628",
+        "total_initial_points": "127272",
+        "total_note_points": "11700",
+        "total_reserved_points": "500",
+        "total_returned_points": "23092",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-556-527d3d660932-17fa3db0d3f7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48509233744",
-      "updatedAt": "2026-12-10T09:23:21.957Z",
+      "updatedAt": "2026-12-10T09:23:28.274Z",
       "commentId": 7580612533,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
