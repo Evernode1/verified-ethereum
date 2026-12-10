@@ -15,6 +15,23 @@
       "title": "leanVM random-permutation model: Keccak-256 over π is collision resistant, a run of Q ≤ 2^1500 calls to π/π⁻¹ yields a collision with probability ≤ 2Q²·2^-256",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "43",
+        "initial_points": "4139",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4182",
+        "problem": "verified-ethereum",
+        "returned_points": "739",
+        "total_award_budgets": "131725",
+        "total_awarded": "131225",
+        "total_impact_points": "3628",
+        "total_initial_points": "127597",
+        "total_note_points": "11700",
+        "total_reserved_points": "500",
+        "total_returned_points": "23157",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-517-b8b81d1b5918-5db676f520c9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48509233744",
-      "updatedAt": "2026-12-10T09:34:44.560Z",
+      "updatedAt": "2026-12-10T09:34:50.969Z",
       "commentId": 7580894380,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
