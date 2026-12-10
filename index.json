@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Compose leanVM Copy scalar propagation across a same-frame basic block",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "120",
+      "awardBudget": "150",
+      "initialPaid": "120",
+      "impactReserve": "30",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-443-7cf4da3e4f05-47e395b9c054"
       ],
       "report": "reports/pr-597-ab4204132336-5f7bdf68fb88.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48610226191",
-      "updatedAt": "2026-12-10T20:00:57.272Z",
+      "updatedAt": "2026-12-10T20:01:04.976Z",
       "commentId": 7595967941,
       "needsResume": true
     },
