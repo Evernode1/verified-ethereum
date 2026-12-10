@@ -15,6 +15,23 @@
       "title": "Complete pointwise zero pattern and exact zero-fiber cardinalities of leanVM keccakInstanceWeights",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2500",
+        "problem": "verified-ethereum",
+        "returned_points": "500",
+        "total_award_budgets": "137200",
+        "total_awarded": "136570",
+        "total_impact_points": "3850",
+        "total_initial_points": "132720",
+        "total_note_points": "11700",
+        "total_reserved_points": "630",
+        "total_returned_points": "23900",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-583-086fad0b563a-b4689fc5457d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48576802642",
-      "updatedAt": "2026-12-10T15:28:27.725Z",
+      "updatedAt": "2026-12-10T15:28:33.313Z",
       "commentId": 7590539225,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
