@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust leanSPHINCS verify on key and signature bytes equals the imported Statement.LeanSphincs verify and verifyWithKeccak",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-350-f2cfd3f2909f-3369403ea372"
+      ],
       "report": "reports/pr-559-46b1c7b6ee52-dca7dde322bd.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48502410360",
-      "updatedAt": "2026-12-10T08:47:46.265Z",
+      "updatedAt": "2026-12-10T08:47:52.908Z",
       "commentId": 7579947914,
       "needsResume": true
     },
