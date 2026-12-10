@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM Rust prover commitments (parallel Reed-Solomon encoder, LeafHasher, tree) equal the imported stackWordFast, levelWordFast and buildTreeM",
       "status": "credited",
-      "points": "960",
+      "points": "1040",
       "walletTotalPoints": {
         "impact_points": "669",
         "initial_points": "9449",
@@ -35,15 +35,15 @@
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "80",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-563-42a69c80573c-e7301f53a6bc",
-        "status": "provisional",
+        "status": "settled",
         "budget": 240,
         "band_points": 80,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "160",
+        "returned_points": "80",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-563-42a69c80573c-e7301f53a6bc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48514003691",
-      "updatedAt": "2026-12-10T09:52:21.204Z",
+      "updatedAt": "2026-12-10T09:52:27.648Z",
       "commentId": 7581301638,
       "needsResume": true
     },
