@@ -20,14 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-603-c0374bf0a607-921dcae5c866",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-509-2c29dfd80424-264e3524e2d9",
+            "points": "31",
+            "reason_excerpt": "Substantively used: its lazy-to-uniform probability identity supplies the permutation average in the final event equality, and its complete-log query facts support the forward and inverse cases of lazy_full. This is useful, replaceable formal infrastructure for a known lazy/eager equivalence, not discovery credit.",
+            "reason_hash": "e39edeb4e2166e308f3818885cb59cedc5650b1363b8d94919bb7d395ee5319f"
+          },
+          {
+            "band": 2,
+            "id": "pr-519-94234e3d7964-10ff0d2b4960",
+            "points": "62",
+            "reason_excerpt": "Substantively used in verifier_fix: its fixed-permutation conformance theorem replaces the Lean verifier verdict with the Rust-model verdict at each permutation. Its walk model also defines the downstream acceptance predicate. This implementation-specific bridge is beyond routine infrastructure: without an equivalent conformance proof, the experiment equality would not establish the claimed Rust connection. Credit remains limited by the hand-transcribed model and field-product hypothesis.",
+            "reason_hash": "143a0d3c339eb17107068ba8e8e3d73b6b1c614ff3c0aeddf45ab332f4cc4cbf"
+          }
+        ],
+        "reason": "The dependencies provide distinct mathematical links, not citation-only use or duplicated credit: one connects lazy sampling to fixed permutations; the other connects fixed-permutation verification to the Rust model. The downstream adds naturality and whole-game arguments, so the evidence supports meaningful composition rather than artificial splitting or circular attribution. Identity arrangements play no role. Three bands allocate 93 points from the existing 95-point reserve; the remaining 2 points return to the downstream contributor. The upfront payout is unchanged, with no extra issuance "
+      },
       "dependencies": [
         "pr-509-2c29dfd80424-264e3524e2d9",
         "pr-519-94234e3d7964-10ff0d2b4960"
       ],
       "report": "reports/pr-603-c0374bf0a607-921dcae5c866.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48625504009",
-      "updatedAt": "2026-12-10T21:17:44.182Z",
+      "updatedAt": "2026-12-10T21:17:51.708Z",
       "commentId": 7599105532,
       "needsResume": true
     },
