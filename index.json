@@ -15,6 +15,23 @@
       "title": "leanVM Rust aggregator's child Merkle advice (merkle_hints, merkle_cap_depth) equals the imported merkleHints and capDepthOf, with no panic",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "1133",
+        "initial_points": "12219",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13352",
+        "problem": "verified-ethereum",
+        "returned_points": "1219",
+        "total_award_budgets": "145025",
+        "total_awarded": "144235",
+        "total_impact_points": "4359",
+        "total_initial_points": "139876",
+        "total_note_points": "11700",
+        "total_reserved_points": "790",
+        "total_returned_points": "24796",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-601-f3d3c7758a5e-a707d071de51.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48647694093",
-      "updatedAt": "2026-12-10T23:00:09.024Z",
+      "updatedAt": "2026-12-10T23:00:16.274Z",
       "commentId": 7602036036,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-536-f8d57b32403a-032f9b4de357",
