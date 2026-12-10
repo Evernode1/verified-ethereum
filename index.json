@@ -20,7 +20,31 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-521-6bc67c7c8d9f-d11b2b4aabd3",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-506-739a307a630d-6c3e8ff4b633",
+            "points": "120",
+            "reason_excerpt": "The proof body uses KeccakChain.keccak_layers_sound to bound the first stage after a false first claim. It also uses stAfter, det_layer and out_layer for the tape bookkeeping. This supplies the 12(2k+81) chain term of the final (24k+1010)/2^128 bound, which the new first-claim and opening arguments do not replace. It is substantive reuse of a specific nontrivial soundness theorem, not a citation. The use is not routine infrastructure, since the downstream result needs that exact chain bound. Self-reuse is judged the same as reuse across identities.",
+            "reason_hash": "2afa04a21e48629c93a89f240b95a9d3def74bbf072e9afef718fbf4c275b15e"
+          },
+          {
+            "band": 1,
+            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
+            "points": "60",
+            "reason_excerpt": "The play interactive semantics, play_bind, cubeSum, the multilinearEval lemmas and the stage/card_imp counting are used in the proof body. Every probability bound is stated in this framework. It is useful and necessary known infrastructure, and the Schwartz-Zippel, first-claim and opening-identity work is new in the downstream record. It is also replaceable by other formulations of interactive semantics and sums. That justifies modest infrastructure credit, not discovery credit.",
+            "reason_hash": "eeb7e9a2559e7f05ce1347e5bd551d4c0e901b9e812b9df82d5032dbbb9bffbf"
+          }
+        ],
+        "reason": "The global ceiling is three bands. I gave PR 506 band 2 for essential, non-routine reuse of its chain bound. I gave PR 427 band 1 for useful but replaceable infrastructure. I gave PR 500 band 0: it supplies definitions (bE, stOf, claimSum) and a per-layer bound, but the per-layer bound is already carried through PR 506. Crediting it separately would be partly double-counting, and the excerpted evidence does not show strong independent use beyond notation. I did not spend the remaining band, and unallocated reserve returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9",
         "pr-500-edb99b5c3081-eb075a842ee0",
@@ -28,7 +52,7 @@
       ],
       "report": "reports/pr-521-6bc67c7c8d9f-d11b2b4aabd3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48453993065",
-      "updatedAt": "2026-12-10T02:54:21.212Z",
+      "updatedAt": "2026-12-10T02:54:29.221Z",
       "commentId": 7572667479,
       "needsResume": true
     },
