@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-593-b404a988645a-42fb2723377c",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-272-866f6863f5b0-9e8d15526f94",
+            "points": "30",
+            "reason_excerpt": "The downstream proof pairs sparse reverse propagation with this artifact's actual indexed forward layers, then explicitly applies its forward novel-basis theorem to identify every retained coefficient. The bounded dependency excerpt supports the needed characteristic-two formula under nonzero subspace diagonals. Replacing this dependency would require reconstructing the transform-specific correctness bridge, not merely substituting generic linear-algebra infrastructure. This is substantive formal reuse, not discovery credit for known NTT mathematics.",
+            "reason_hash": "0566e8f1b8700ddc2505beaae53927ed11584fd0d3087e1c10a1d6e5ce4324ea"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve; return the remaining 15 points to the downstream contributor without changing the upfront payout. The demonstrated reuse is mathematically central and exceeds routine infrastructure, but does not establish unusually strong impact warranting band3. The sparse adjoint and coefficient-recovery extension is distinct from forward/inverse correctness, with no demonstrated artificial splitting, circular attribution, or duplicate allocation."
+      },
       "dependencies": [
         "pr-272-866f6863f5b0-9e8d15526f94"
       ],
       "report": "reports/pr-593-b404a988645a-42fb2723377c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48610226191",
-      "updatedAt": "2026-12-10T19:35:34.332Z",
+      "updatedAt": "2026-12-10T19:35:41.123Z",
       "commentId": 7595349210,
       "needsResume": true
     },
