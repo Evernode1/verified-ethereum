@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Unique decoding and a joint soundness bound for the leanVM WHIR terminal verifier on arbitrary committed rows",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-594-20987d4d3f93-cb673d919424.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48604597429",
-      "updatedAt": "2026-12-10T19:08:12.287Z",
+      "updatedAt": "2026-12-10T19:08:17.894Z",
       "commentId": 7594530115,
       "needsResume": true
     },
