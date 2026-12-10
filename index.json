@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM recursive aggregation: the guest's claim batching has soundness error exactly 1 − (1 − (2n−1)/|S|)(1 − 2/|S|)^vars, attained, below the union bound",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-391-ff0054499c57-824cd2aa2acf"
+      ],
       "report": "reports/pr-575-56370741b360-7469beaccb8c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48625504009",
-      "updatedAt": "2026-12-10T20:47:55.182Z",
+      "updatedAt": "2026-12-10T20:48:05.772Z",
       "commentId": 7599302855,
       "needsResume": true
     },
