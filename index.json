@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Restart the leanVM WHIR verifier after a glued level with empty fold and glue histories",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-397-e42ea6f81ab7-ac1663d85e5b"
+      ],
       "report": "reports/pr-592-91ae421c7cbe-72e86fb80ec1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48596308901",
-      "updatedAt": "2026-12-10T17:21:15.132Z",
+      "updatedAt": "2026-12-10T17:21:21.923Z",
       "commentId": 7593303109,
       "needsResume": true
     },
