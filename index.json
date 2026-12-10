@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM's honest WHIR level gluing is the verifier's glueLevel: prover query table = inducedWeight, OOD answer = multilinear value, claim invariant kept",
       "status": "credited",
-      "points": "380",
+      "points": "444",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "2300",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "64",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-511-2e0f747d53a2-fdf34135bb49",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "31",
+        "returned_points": "64",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-511-2e0f747d53a2-fdf34135bb49.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48453993065",
-      "updatedAt": "2026-12-10T02:40:40.485Z",
+      "updatedAt": "2026-12-10T02:40:47.032Z",
       "commentId": 7572456885,
       "needsResume": true
     },
