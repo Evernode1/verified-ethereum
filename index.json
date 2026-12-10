@@ -15,6 +15,23 @@
       "title": "leanVM's WHIR fold rounds are sound: from a false claim, k adaptive rounds of foldRounds end on the honestly folded tables' value w.p. at most 2k/|E|",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "74",
+        "initial_points": "7950",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8024",
+        "problem": "verified-ethereum",
+        "returned_points": "1350",
+        "total_award_budgets": "144550",
+        "total_awarded": "143760",
+        "total_impact_points": "4359",
+        "total_initial_points": "139401",
+        "total_note_points": "11700",
+        "total_reserved_points": "790",
+        "total_returned_points": "24701",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-536-f8d57b32403a-032f9b4de357.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48647694093",
-      "updatedAt": "2026-12-10T22:49:00.667Z",
+      "updatedAt": "2026-12-10T22:49:08.789Z",
       "commentId": 7602316428,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
