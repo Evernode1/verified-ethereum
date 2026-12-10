@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust aggregation prover's batching is complete: for true child claims it sends the true sumcheck messages and the imported batchWith accepts",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-570-cd7a4745fb3c-ff15d3ee80c9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48528656771",
-      "updatedAt": "2026-12-10T10:59:56.429Z",
+      "updatedAt": "2026-12-10T11:00:01.934Z",
       "commentId": 7583424900,
       "needsResume": true
     },
