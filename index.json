@@ -15,6 +15,23 @@
       "title": "leanVM recursive aggregation: the guest's claim batching has soundness error exactly 1 − (1 − (2n−1)/|S|)(1 − 2/|S|)^vars, attained, below the union bound",
       "status": "credited",
       "points": "444",
+      "walletTotalPoints": {
+        "impact_points": "43",
+        "initial_points": "7475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7518",
+        "problem": "verified-ethereum",
+        "returned_points": "1255",
+        "total_award_budgets": "142575",
+        "total_awarded": "141785",
+        "total_impact_points": "4266",
+        "total_initial_points": "137519",
+        "total_note_points": "11700",
+        "total_reserved_points": "790",
+        "total_returned_points": "24399",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -43,9 +60,9 @@
       ],
       "report": "reports/pr-575-56370741b360-7469beaccb8c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48625504009",
-      "updatedAt": "2026-12-10T21:03:52.914Z",
+      "updatedAt": "2026-12-10T21:04:01.231Z",
       "commentId": 7599302855,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
