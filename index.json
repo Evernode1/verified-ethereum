@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM's WHIR final level is sound: a false running claim survives the terminal sumcheck and weight check for at most 2μ/2^128",
       "status": "credited",
-      "points": "180",
+      "points": "210",
       "walletTotalPoints": {
         "impact_points": "240",
         "initial_points": "2583",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "30",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-543-9bef7907e210-6c022bf55bb8",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "15",
+        "returned_points": "30",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-543-9bef7907e210-6c022bf55bb8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48474338811",
-      "updatedAt": "2026-12-10T05:36:33.548Z",
+      "updatedAt": "2026-12-10T05:36:39.877Z",
       "commentId": 7575342035,
       "needsResume": true
     },
