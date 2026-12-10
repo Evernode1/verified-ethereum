@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-500-edb99b5c3081-eb075a842ee0",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
+            "points": "62",
+            "reason_excerpt": "The proof body of pr-500-edb99b5c3081-eb075a842ee0 applies PR 427's SumcheckSound.sumcheck_sound twice. One application covers the equality-mode sumcheck over pack and segment (the 2k term of the bound), and the other covers the 11-round plain sumcheck over the bit position (the 33 term). Both applications start from a transcript prefix, via the sound_card shift. The run lemmas play_bind, play_readScalars, play_grind and play_round also drive the layer's run analysis. PR 427 supplies the interactive semantics (play, cubeSum, LowDeg, Accepts) and the multi-round bound against adaptive provers, ",
+            "reason_hash": "a499b355c4ebad7386757f767f1733404ec9ae85ddef7235e095aaf03b15197e"
+          }
+        ],
+        "reason": "The only eligible dependency, PR 427, has verified proof-body use. It is essential to two of the four error terms in the downstream bound and to the interactive run semantics, and it is not artificially split or circular. Its use is substantive reuse of reusable multi-round sumcheck soundness, which earns band 2. It does not earn band 3 because the layer-specific algebra and the composition of bad events are the downstream's own contribution. The allocation is identical regardless of wallet or account identity."
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9"
       ],
       "report": "reports/pr-500-edb99b5c3081-eb075a842ee0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48428997850",
-      "updatedAt": "2026-12-10T00:09:04.523Z",
+      "updatedAt": "2026-12-10T00:09:12.266Z",
       "commentId": 7569297560,
       "needsResume": true
     },
