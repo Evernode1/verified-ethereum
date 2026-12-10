@@ -15,6 +15,23 @@
       "title": "Exact classification of minimum and second-smallest distances for leanVM multilinearEval over GF(2^128)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "550",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "550",
+        "problem": "verified-ethereum",
+        "returned_points": "110",
+        "total_award_budgets": "125775",
+        "total_awarded": "125350",
+        "total_impact_points": "3454",
+        "total_initial_points": "121896",
+        "total_note_points": "11700",
+        "total_reserved_points": "425",
+        "total_returned_points": "22216",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-542-90a6aa4842c4-3e040ce0f5d6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48474331391",
-      "updatedAt": "2026-12-10T05:10:05.705Z",
+      "updatedAt": "2026-12-10T05:10:12.562Z",
       "commentId": 7575340718,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-540-0a3f3a275a7c-aa043bb89d91",
