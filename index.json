@@ -15,6 +15,23 @@
       "title": "Exact child-message fiber counts for leanVM one-level bus GKR steps",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1675",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1675",
+        "problem": "verified-ethereum",
+        "returned_points": "335",
+        "total_award_budgets": "134275",
+        "total_awarded": "133550",
+        "total_impact_points": "3788",
+        "total_initial_points": "129762",
+        "total_note_points": "11700",
+        "total_reserved_points": "725",
+        "total_returned_points": "23282",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-572-2078d610fdcb-89bcb2349e67.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48536725671",
-      "updatedAt": "2026-12-10T11:52:01.662Z",
+      "updatedAt": "2026-12-10T11:52:07.520Z",
       "commentId": 7584602774,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-518-f10ab0db0734-958bef09c5e1",
