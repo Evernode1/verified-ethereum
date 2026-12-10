@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "The deployed leanVM Rust verify_execution in upstream's knowledge-soundness experiment: equal probabilities for every event, and the bound carries over",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "1071",
         "initial_points": "11267",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-603-c0374bf0a607-921dcae5c866",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 1,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-603-c0374bf0a607-921dcae5c866.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48633260705",
-      "updatedAt": "2026-12-10T21:42:18.247Z",
+      "updatedAt": "2026-12-10T21:42:27.011Z",
       "commentId": 7599105532,
       "needsResume": true
     },
