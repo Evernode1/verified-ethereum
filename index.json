@@ -15,15 +15,32 @@
       "title": "leanVM aggregation trees cannot amplify signature claims: root XMSS/SPHINCS lists are subperms of the raw verified claims, or a bounded collision",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "430",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "430",
+        "problem": "verified-ethereum",
+        "returned_points": "10",
+        "total_award_budgets": "139750",
+        "total_awarded": "139055",
+        "total_impact_points": "4092",
+        "total_initial_points": "134963",
+        "total_note_points": "11700",
+        "total_reserved_points": "695",
+        "total_returned_points": "24103",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-17-05e2b648fc4d-e4b0eb1322ed"
       ],
       "report": "reports/pr-590-452ca854b55c-fcfd96c05d35.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48600142779",
-      "updatedAt": "2026-12-10T18:20:04.873Z",
+      "updatedAt": "2026-12-10T18:20:12.631Z",
       "commentId": 7593853305,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-519-94234e3d7964-10ff0d2b4960",
