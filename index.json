@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-511-2e0f747d53a2-fdf34135bb49",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-391-ff0054499c57-824cd2aa2acf",
+            "points": "31",
+            "reason_excerpt": "Useful but replaceable known infrastructure, with verified substantive proof-body use. The multilinearEval-to-eqKernel inner-product identity connects the downstream tensor computation to the OOD answer, query-table extension and gluing invariant; the eqKernel extension and cube-value identities supply the OOD weight and selector-point conclusions. These are standard multilinear interpolation identities, not new discoveries. Their multiple applications warrant one infrastructure award, not separate awards for each conjunct.",
+            "reason_hash": "3ff56f53071bcfbba72d0a48bfa8c66faa8e64cde9cddfc12559c2f83bbf6706"
+          }
+        ],
+        "reason": "Allocate 31 points from the existing 95-point reserve and return the remaining 64 points to the downstream contributor; the upfront payout is unchanged. The evidence establishes meaningful mathematical reuse rather than citation-only use. However, the reused identities are replaceable standard infrastructure: the downstream result supplies the substantive new prover/verifier connection through computed subspace normalizers and the query-table tensor argument. There is no demonstrated circular attribution or basis for duplicating the award across applications. Higher bands are not justified."
+      },
       "dependencies": [
         "pr-391-ff0054499c57-824cd2aa2acf"
       ],
       "report": "reports/pr-511-2e0f747d53a2-fdf34135bb49.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48453293139",
-      "updatedAt": "2026-12-10T02:35:55.822Z",
+      "updatedAt": "2026-12-10T02:36:03.100Z",
       "commentId": 7572456885,
       "needsResume": true
     },
