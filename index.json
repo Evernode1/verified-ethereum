@@ -15,6 +15,23 @@
       "title": "leanVM Rust verifier's bytecode admission check accepts a word list exactly when it is the imported bytecodeWords of a leanISA program",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "1071",
+        "initial_points": "10887",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "11958",
+        "problem": "verified-ethereum",
+        "returned_points": "1027",
+        "total_award_budgets": "141625",
+        "total_awarded": "140805",
+        "total_impact_points": "4215",
+        "total_initial_points": "136590",
+        "total_note_points": "11700",
+        "total_reserved_points": "820",
+        "total_returned_points": "24230",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-599-045a492c11ee-8caa790d17a0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48614122959",
-      "updatedAt": "2026-12-10T20:15:29.027Z",
+      "updatedAt": "2026-12-10T20:15:35.770Z",
       "commentId": 7595899494,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-597-ab4204132336-5f7bdf68fb88",
