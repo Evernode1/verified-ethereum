@@ -15,6 +15,23 @@
       "title": "Exact leanVM stacked-opening claim count and sharp first WHIR batch budget",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "155",
+        "initial_points": "18867",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "19022",
+        "problem": "verified-ethereum",
+        "returned_points": "6147",
+        "total_award_budgets": "120100",
+        "total_awarded": "119530",
+        "total_impact_points": "2903",
+        "total_initial_points": "116627",
+        "total_note_points": "11700",
+        "total_reserved_points": "570",
+        "total_returned_points": "21487",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-513-2f30225860e7-077ef191ade6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48437080221",
-      "updatedAt": "2026-12-10T00:41:11.212Z",
+      "updatedAt": "2026-12-10T00:41:16.819Z",
       "commentId": 7570135830,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-500-edb99b5c3081-eb075a842ee0",
