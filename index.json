@@ -20,13 +20,30 @@
       "impactReserve": "240",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-505-2b2bbf1e224b-3dd845b2c379",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-494-2c64554731cf-5b132eceb404",
+            "points": "160",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream loop's terminal case applies Wf.result to establish final-level simulation, while non-final levels reuse sim_rounds, sim_merkle, row-evaluation correctness and length lemmas. These results discharge concrete simulation and shape obligations rather than merely supplying imports or citations. Replacing them would require reproving the final-level argument and significant helper correctness. The earlier singleton-level simulation is a coherent reusable component, not merely a duplicate of the downstream complete-loop theorem.",
+            "reason_hash": "924786073097b503047d63d240048284f4d9de5b60e9b2162f3a0f202195c955"
+          }
+        ],
+        "reason": "Award two bands, totaling 160 points from the existing 240-point reserve. The bounded dependency excerpt identifies the earlier fold-round, final-level and row-helper result; the downstream proof demonstrates its concrete application and integration with growing-root and glued-claim invariants. No circular attribution or duplicate allocation is supported by the evidence. This establishes substantive formal-proof reuse, but not unusually strong impact warranting band3. The remaining 80 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with "
+      },
       "dependencies": [
         "pr-494-2c64554731cf-5b132eceb404"
       ],
       "report": "reports/pr-505-2b2bbf1e224b-3dd845b2c379.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48428997850",
-      "updatedAt": "2026-12-10T00:23:00.374Z",
+      "updatedAt": "2026-12-10T00:23:09.552Z",
       "commentId": 7568898730,
       "needsResume": true
     },
