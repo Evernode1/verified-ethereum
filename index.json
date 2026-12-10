@@ -15,6 +15,23 @@
       "title": "leanVM's honest prover ringPhi equals the verifier's ring-switching Frobenius sum: ringPhi f g v = sum_k ringCoefficients(f,g)_k v^(2^k)",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "419",
+        "initial_points": "4997",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5416",
+        "problem": "verified-ethereum",
+        "returned_points": "497",
+        "total_award_budgets": "146375",
+        "total_awarded": "145540",
+        "total_impact_points": "4359",
+        "total_initial_points": "141181",
+        "total_note_points": "11700",
+        "total_reserved_points": "835",
+        "total_returned_points": "25021",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-596-0c15b9d86e38-c260a8b6d878.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48661719904",
-      "updatedAt": "2026-12-10T23:35:46.348Z",
+      "updatedAt": "2026-12-10T23:35:51.393Z",
       "commentId": 7594512157,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-614-c82a4c8d622b-902a41166ff3",
