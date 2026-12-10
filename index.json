@@ -15,6 +15,23 @@
       "title": "Exact middle-splice behavior of the pinned leanVM verifier",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "186",
+        "initial_points": "19942",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "20128",
+        "problem": "verified-ethereum",
+        "returned_points": "6362",
+        "total_award_budgets": "130625",
+        "total_awarded": "130155",
+        "total_impact_points": "3598",
+        "total_initial_points": "126557",
+        "total_note_points": "11700",
+        "total_reserved_points": "470",
+        "total_returned_points": "22997",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-561-2e6febf88996-8cd408172c15.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48498693989",
-      "updatedAt": "2026-12-10T08:19:23.006Z",
+      "updatedAt": "2026-12-10T08:19:28.593Z",
       "commentId": 7577973492,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
