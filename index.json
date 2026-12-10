@@ -15,6 +15,23 @@
       "title": "Exact public-memory binding error of leanVM’s compiled verifier, conditional on a permutation transcript",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4465",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4465",
+        "problem": "verified-ethereum",
+        "returned_points": "765",
+        "total_award_budgets": "145725",
+        "total_awarded": "144890",
+        "total_impact_points": "4359",
+        "total_initial_points": "140531",
+        "total_note_points": "11700",
+        "total_reserved_points": "835",
+        "total_returned_points": "24891",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-614-c82a4c8d622b-902a41166ff3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48661719904",
-      "updatedAt": "2026-12-10T23:27:15.566Z",
+      "updatedAt": "2026-12-10T23:27:21.129Z",
       "commentId": 7602448914,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-610-428315b4c75f-6e1e72651aa4",
