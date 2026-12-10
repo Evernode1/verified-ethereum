@@ -15,6 +15,23 @@
       "title": "leanVM's WHIR final-level query check is sound: a final message off the committed word on a set B passes with probability at most (1-|B|/2^depth)^count",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "326",
+        "initial_points": "3934",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4260",
+        "problem": "verified-ethereum",
+        "returned_points": "334",
+        "total_award_budgets": "130625",
+        "total_awarded": "130155",
+        "total_impact_points": "3598",
+        "total_initial_points": "126557",
+        "total_note_points": "11700",
+        "total_reserved_points": "470",
+        "total_returned_points": "22997",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-543-9bef7907e210-6c022bf55bb8",
@@ -22,9 +39,9 @@
       ],
       "report": "reports/pr-565-3c7074914857-ef9946201211.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48498693989",
-      "updatedAt": "2026-12-10T08:29:25.321Z",
+      "updatedAt": "2026-12-10T08:29:32.775Z",
       "commentId": 7579437308,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-561-2e6febf88996-8cd408172c15",
