@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-570-cd7a4745fb3c-ff15d3ee80c9",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-556-527d3d660932-17fa3db0d3f7",
+            "points": "62",
+            "reason_excerpt": "The settled downstream proof directly reuses pr-556's Bt.run/Bt.finish Rust batching model, Bt.result, and its fold/eq-table lemmas to connect the Rust prover's transcript to upstream batchWith. This is verified proof-body use, not citation-only or replaceable routine infrastructure: pr-570 extends that foundation to completeness, true sumcheck messages, and the final accepted reduced claim.",
+            "reason_hash": "160dc067534b1c13935b58a4df0f01439096d92f812653916009cff82fec3657"
+          }
+        ],
+        "reason": "One eligible earlier artifact was substantively and non-routinely reused in the downstream proof. The evidence supports band2, but not the unusually strong impact required for band3."
+      },
       "dependencies": [
         "pr-556-527d3d660932-17fa3db0d3f7"
       ],
       "report": "reports/pr-570-cd7a4745fb3c-ff15d3ee80c9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48528656771",
-      "updatedAt": "2026-12-10T11:07:27.662Z",
+      "updatedAt": "2026-12-10T11:07:33.670Z",
       "commentId": 7583424900,
       "needsResume": true
     },
