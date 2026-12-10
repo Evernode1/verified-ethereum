@@ -15,6 +15,23 @@
       "title": "leanVM random-permutation model: an adversary making Q calls to π/π⁻¹ fixes a bad edge (x, π x) with probability at most Q·max(bf,bi)/(2^1600+1−Q)",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3014",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3014",
+        "problem": "verified-ethereum",
+        "returned_points": "514",
+        "total_award_budgets": "124050",
+        "total_awarded": "123625",
+        "total_impact_points": "3454",
+        "total_initial_points": "120171",
+        "total_note_points": "11700",
+        "total_reserved_points": "425",
+        "total_returned_points": "21871",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-512-1188686b6031-b4699fda9b82.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48461856358",
-      "updatedAt": "2026-12-10T03:27:02.011Z",
+      "updatedAt": "2026-12-10T03:27:07.381Z",
       "commentId": 7573565739,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-521-6bc67c7c8d9f-d11b2b4aabd3",
