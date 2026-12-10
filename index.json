@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM's Keccak GKR layer is sound: a false claim on a round's outputs survives verifyKeccakLayer for at most (2k+81)/2^128",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "930",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-500-edb99b5c3081-eb075a842ee0",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-500-edb99b5c3081-eb075a842ee0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48428997850",
-      "updatedAt": "2026-12-10T00:25:37.377Z",
+      "updatedAt": "2026-12-10T00:25:44.074Z",
       "commentId": 7569297560,
       "needsResume": true
     },
