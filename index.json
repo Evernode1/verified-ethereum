@@ -20,7 +20,31 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-544-d7833b037c94-b49c8a3a5f5b",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-521-6bc67c7c8d9f-d11b2b4aabd3",
+            "points": "86",
+            "reason_excerpt": "Substantive reuse of the completed Keccak reduction, not merely its definitions or imports. The eligible excerpt establishes soundness of pinned verifyKeccak for committed slice and word tables. The downstream proof applies keccak_sound_aux to the honest-slice case, supplying the 24k+1010 reduction term before removing slice honesty through ring switching. Replacing this dependency would require reconstructing the end-to-end reduction, rather than substituting routine bookkeeping.",
+            "reason_hash": "3e72b79fb276fb55c632b360c1a394ae28e106fc944f5edb6706343c7ab2ac33"
+          },
+          {
+            "band": 1,
+            "id": "pr-497-ada4b884318f-e3bb88131ef5",
+            "points": "43",
+            "reason_excerpt": "Useful, replaceable known mathematical infrastructure with a concrete downstream role. The eligible excerpt bounds collisions of ringTarget for distinct slice lists of length at most 64 over the verifier's sixteen challenges by 2|E|^15. The downstream proof applies that bound to dishonest slices after conditioning on the preceding transcript, supplying the additional 2 in 24k+1012. This merits modest formal-infrastructure impact, not discovery credit for polynomial collision bounds.",
+            "reason_hash": "b744b9125310f754381509d96d394b3be254f1e9e01fba736e92e8cdc7e2a371"
+          }
+        ],
+        "reason": "Three bands allocate 129 points from the existing 130-point reserve; the remaining 1 point returns to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursive propagation. PR 486 also supplies a meaningful algebraic bridge through additivity and the hypercube identity, but receives no allocation under the shared ceiling: priority goes to the substantial end-to-end reduction and the collision estimate directly discharging the newly admitted dishonest-slice case. PRs 427, 500 and 506 are used for semantics, counting and tape bookkeeping; their bro"
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9",
         "pr-500-edb99b5c3081-eb075a842ee0",
@@ -31,7 +55,7 @@
       ],
       "report": "reports/pr-544-d7833b037c94-b49c8a3a5f5b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48476454855",
-      "updatedAt": "2026-12-10T06:23:38.952Z",
+      "updatedAt": "2026-12-10T06:23:46.047Z",
       "commentId": 7575983509,
       "needsResume": true
     },
