@@ -15,6 +15,23 @@
       "title": "leanVM Rust prover transcript (FiatShamirState, ProverState), driven by any verifier program and script, writes the proof bytes of the imported runScript",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "669",
+        "initial_points": "8044",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8713",
+        "problem": "verified-ethereum",
+        "returned_points": "804",
+        "total_award_budgets": "130150",
+        "total_awarded": "129680",
+        "total_impact_points": "3598",
+        "total_initial_points": "126082",
+        "total_note_points": "11700",
+        "total_reserved_points": "470",
+        "total_returned_points": "22902",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-558-146772733653-4c7bd5bdb57c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48488461686",
-      "updatedAt": "2026-12-10T07:47:50.772Z",
+      "updatedAt": "2026-12-10T07:47:57.821Z",
       "commentId": 7577547090,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-553-24fac59a467b-59a9041225f8",
