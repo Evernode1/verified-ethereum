@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-597-ab4204132336-5f7bdf68fb88",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-443-7cf4da3e4f05-47e395b9c054",
+            "points": "20",
+            "reason_excerpt": "The verified scalar-use kernel supplies exact executeWith equality for XOR, MUL and visitor-permitted DEREF operands in scalar_step, which the downstream block induction uses at each permitted row. Its JUMP component also directly closes the final-jump boundary. Replacing it would require reconstructing the executor-specific SET/MUL witness argument and operand-substitution cases, rather than substituting routine library infrastructure. This is substantive reuse, while the downstream contribution separately supplies the guarded evaluator, frame preservation and list composition.",
+            "reason_hash": "2e5ab9fd43d2faa30b01c54e321cfaf484fc72342484fd33214bcae9cf7536ea"
+          }
+        ],
+        "reason": "Award two bands, totaling 20 points from the existing 30-point reserve. The evidence demonstrates meaningful reuse of a specialized semantic prerequisite, not citation-only use or a duplicated downstream theorem. The scalar kernel and block-composition result have distinct mathematical roles; no circular attribution is evidenced. This is not discovery credit for the general idea of copy propagation. The demonstrated impact supports band2, but not unusually strong band3 impact. The remaining 10 reserve points return to the downstream contributor; the upfront payout remains unchanged, with no ne"
+      },
       "dependencies": [
         "pr-443-7cf4da3e4f05-47e395b9c054"
       ],
       "report": "reports/pr-597-ab4204132336-5f7bdf68fb88.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48610226191",
-      "updatedAt": "2026-12-10T20:03:51.691Z",
+      "updatedAt": "2026-12-10T20:03:59.323Z",
       "commentId": 7595967941,
       "needsResume": true
     },
