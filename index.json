@@ -15,6 +15,23 @@
       "title": "leanVM's WHIR level gluing is sound: a wrong claim, OOD value or query value survives a non-final level's λ batching for at most q+1 of 2^128 λ",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "326",
+        "initial_points": "3609",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3935",
+        "problem": "verified-ethereum",
+        "returned_points": "269",
+        "total_award_budgets": "128450",
+        "total_awarded": "127980",
+        "total_impact_points": "3598",
+        "total_initial_points": "124382",
+        "total_note_points": "11700",
+        "total_reserved_points": "470",
+        "total_returned_points": "22562",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-547-83f0ce5f85ab-4f76bfc8ca28.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48478502972",
-      "updatedAt": "2026-12-10T07:01:20.120Z",
+      "updatedAt": "2026-12-10T07:01:27.289Z",
       "commentId": 7577214165,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
