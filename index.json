@@ -15,6 +15,23 @@
       "title": "leanVM recursive aggregation: batching K nodes on one random permutation defers a true claim over a false child claim w.p. at most K × the one-node bound",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "43",
+        "initial_points": "6324",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6367",
+        "problem": "verified-ethereum",
+        "returned_points": "1124",
+        "total_award_budgets": "138300",
+        "total_awarded": "137670",
+        "total_impact_points": "3912",
+        "total_initial_points": "133758",
+        "total_note_points": "11700",
+        "total_reserved_points": "630",
+        "total_returned_points": "24058",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-528-db2813b8d974-cf2b264fafb2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48590915763",
-      "updatedAt": "2026-12-10T16:40:07.988Z",
+      "updatedAt": "2026-12-10T16:40:14.312Z",
       "commentId": 7592544351,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-584-a8d13031b785-a12c2907468a",
