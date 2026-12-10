@@ -1,6 +1,78 @@
 {
   "entries": [
     {
+      "id": "pr-506-739a307a630d-6c3e8ff4b633",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 506,
+      "head": "739a307a630daa4877f59f654dcc7b045ea6e125",
+      "wallet": "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510",
+      "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1",
+      "protocolCommit": "18e5ad97b9a5085442fc4f6fd7dc2630a5edb32d",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM's Keccak GKR is sound over a segment's twelve rounds of the pinned Keccak-f: error 12(2k+81)/2^128",
+      "status": "credited",
+      "points": "720",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1683",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1683",
+        "problem": "verified-ethereum",
+        "returned_points": "143",
+        "total_award_budgets": "121000",
+        "total_awarded": "120490",
+        "total_impact_points": "3063",
+        "total_initial_points": "117427",
+        "total_note_points": "11700",
+        "total_reserved_points": "510",
+        "total_returned_points": "21567",
+        "transferable": false
+      },
+      "awardBudget": "900",
+      "initialPaid": "720",
+      "impactReserve": "180",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-506-739a307a630d-6c3e8ff4b633",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
+            "points": "60",
+            "reason_excerpt": "Useful but replaceable known infrastructure: the downstream proof applies the pinned sumcheck soundness theorem at transcript prefixes for both the pack/segment equality-mode sumcheck and the 11-round bit-position sumcheck, supplying the 2k and 33 terms in the per-layer error bound. Its interactive execution lemmas also support the run argument. This is concrete mathematical reuse, not merely an import, but warrants infrastructure rather than discovery credit.",
+            "reason_hash": "93ca0a0e0caf5a01206fba2eb837a0b8fa1a65358b7271055d050438e04c3c63"
+          },
+          {
+            "band": 2,
+            "id": "pr-500-edb99b5c3081-eb075a842ee0",
+            "points": "120",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof applies the earlier Keccak layer soundness bound at each chain step, discharging its adjointness hypothesis with the newly proved pinned linear adjointness and identifying its output with the pinned Keccak round. This specialized theorem supplies the local soundness implication composed across twelve layers. The separation is mathematically meaningful rather than artificial: the downstream result additionally proves the pinned-function bridges, exact tape bookkeeping and chain induction.",
+            "reason_hash": "7e7295f93fdec4fe14b07d9d770200bcc315b0f3e2960012fc8cdc5b25d99104"
+          }
+        ],
+        "reason": "Allocate three bands total, paying 180 points from the existing downstream reserve. The awards distinguish generic sumcheck infrastructure from the specialized layer theorem; they do not recursively reward the layer theorem's own dependencies or count twelve applications as twelve awards. Verified proof-body use and the documented mathematical roles support both allocations. No circular attribution or duplicative award is established. The downstream theorem retains credit for its new adjointness, round correspondence and chain argument. The upfront payout and fixed total budget remain unchange"
+      },
+      "dependencies": [
+        "pr-427-de7aef3b10b2-8e66c36925f9",
+        "pr-500-edb99b5c3081-eb075a842ee0"
+      ],
+      "report": "reports/pr-506-739a307a630d-6c3e8ff4b633.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48448885981",
+      "updatedAt": "2026-12-10T01:50:27.258Z",
+      "commentId": 7570724417,
+      "needsResume": true
+    },
+    {
       "id": "pr-509-2c29dfd80424-264e3524e2d9",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -108,78 +180,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48441423948",
       "updatedAt": "2026-12-10T01:19:59.067Z",
       "commentId": 7513135898,
-      "needsResume": true
-    },
-    {
-      "id": "pr-506-739a307a630d-6c3e8ff4b633",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 506,
-      "head": "739a307a630daa4877f59f654dcc7b045ea6e125",
-      "wallet": "0x9E1c7928e6f1714F29297f1daBEB1D48C46ed510",
-      "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1",
-      "protocolCommit": "18e5ad97b9a5085442fc4f6fd7dc2630a5edb32d",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM's Keccak GKR is sound over a segment's twelve rounds of the pinned Keccak-f: error 12(2k+81)/2^128",
-      "status": "credited",
-      "points": "720",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1683",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1683",
-        "problem": "verified-ethereum",
-        "returned_points": "143",
-        "total_award_budgets": "121000",
-        "total_awarded": "120490",
-        "total_impact_points": "3063",
-        "total_initial_points": "117427",
-        "total_note_points": "11700",
-        "total_reserved_points": "510",
-        "total_returned_points": "21567",
-        "transferable": false
-      },
-      "awardBudget": "900",
-      "initialPaid": "720",
-      "impactReserve": "180",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-506-739a307a630d-6c3e8ff4b633",
-        "status": "provisional",
-        "budget": 180,
-        "band_points": 60,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
-            "points": "60",
-            "reason_excerpt": "Useful but replaceable known infrastructure: the downstream proof applies the pinned sumcheck soundness theorem at transcript prefixes for both the pack/segment equality-mode sumcheck and the 11-round bit-position sumcheck, supplying the 2k and 33 terms in the per-layer error bound. Its interactive execution lemmas also support the run argument. This is concrete mathematical reuse, not merely an import, but warrants infrastructure rather than discovery credit.",
-            "reason_hash": "93ca0a0e0caf5a01206fba2eb837a0b8fa1a65358b7271055d050438e04c3c63"
-          },
-          {
-            "band": 2,
-            "id": "pr-500-edb99b5c3081-eb075a842ee0",
-            "points": "120",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof applies the earlier Keccak layer soundness bound at each chain step, discharging its adjointness hypothesis with the newly proved pinned linear adjointness and identifying its output with the pinned Keccak round. This specialized theorem supplies the local soundness implication composed across twelve layers. The separation is mathematically meaningful rather than artificial: the downstream result additionally proves the pinned-function bridges, exact tape bookkeeping and chain induction.",
-            "reason_hash": "7e7295f93fdec4fe14b07d9d770200bcc315b0f3e2960012fc8cdc5b25d99104"
-          }
-        ],
-        "reason": "Allocate three bands total, paying 180 points from the existing downstream reserve. The awards distinguish generic sumcheck infrastructure from the specialized layer theorem; they do not recursively reward the layer theorem's own dependencies or count twelve applications as twelve awards. Verified proof-body use and the documented mathematical roles support both allocations. No circular attribution or duplicative award is established. The downstream theorem retains credit for its new adjointness, round correspondence and chain argument. The upfront payout and fixed total budget remain unchange"
-      },
-      "dependencies": [
-        "pr-427-de7aef3b10b2-8e66c36925f9",
-        "pr-500-edb99b5c3081-eb075a842ee0"
-      ],
-      "report": "reports/pr-506-739a307a630d-6c3e8ff4b633.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48441423948",
-      "updatedAt": "2026-12-10T01:19:29.977Z",
-      "commentId": 7570724417,
       "needsResume": true
     },
     {
