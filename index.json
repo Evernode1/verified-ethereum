@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's honest stack opens every column claim: stackArray at Placement.stackPoint is the column's multilinear extension, q_keccak slots included",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-518-f10ab0db0734-958bef09c5e1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48530954927",
-      "updatedAt": "2026-12-10T11:19:16.767Z",
+      "updatedAt": "2026-12-10T11:19:23.011Z",
       "commentId": 7583766943,
       "needsResume": true
     },
