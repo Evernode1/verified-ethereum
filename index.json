@@ -15,6 +15,23 @@
       "title": "leanVM's XOR, MUL, SET, DEREF and JUMP table rows push exactly the leanISA step: towerLanes is the GF(2^128) product, DEREF's gates give derefSource",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3489",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3489",
+        "problem": "verified-ethereum",
+        "returned_points": "609",
+        "total_award_budgets": "124675",
+        "total_awarded": "124250",
+        "total_impact_points": "3454",
+        "total_initial_points": "120796",
+        "total_note_points": "11700",
+        "total_reserved_points": "425",
+        "total_returned_points": "21996",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-514-7e2f0f86725e-4d457727841d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48466996454",
-      "updatedAt": "2026-12-10T04:04:59.022Z",
+      "updatedAt": "2026-12-10T04:05:05.389Z",
       "commentId": 7574290385,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-530-5ea959491c32-8570b9ddd837",
