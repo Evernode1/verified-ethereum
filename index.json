@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-543-9bef7907e210-6c022bf55bb8",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
+            "points": "15",
+            "reason_excerpt": "The earlier artifact supplies the multi-round soundness theorem for the pinned sumcheck verifier. The downstream proof substantively applies it to the terminal three-coefficient sumcheck with g equal to the weight times the final message's multilinear extension, obtaining the 2μ acceptance bound after establishing degree two and translating the transcript-prefix execution into the earlier play semantics. This is useful reuse of established sumcheck infrastructure, not citation-only use. It is replaceable by another suitable formalization of the known soundness argument, so modest infrastructur",
+            "reason_hash": "aef721019d85983629c1b47e09d58ce248f952229c429fa5421ca44f567ee370"
+          }
+        ],
+        "reason": "Award one band, transferring 15 points from the existing 45-point reserve; return the remaining 30 points to the downstream contributor without changing the upfront payout. The downstream contribution adds opening-aware execution semantics, exact-consumption and branch-decomposition lemmas, and the checked-product degree bound, so the evidence supports a genuine integration rather than artificial splitting or duplication. No circular attribution is demonstrated. The evidence does not justify spending additional bands."
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9"
       ],
       "report": "reports/pr-543-9bef7907e210-6c022bf55bb8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48474338811",
-      "updatedAt": "2026-12-10T05:22:22.560Z",
+      "updatedAt": "2026-12-10T05:22:28.651Z",
       "commentId": 7575342035,
       "needsResume": true
     },
