@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM Rust aggregation prover's batching is complete: for true child claims it sends the true sumcheck messages and the imported batchWith accepts",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "829",
         "initial_points": "9909",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-570-cd7a4745fb3c-ff15d3ee80c9",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-570-cd7a4745fb3c-ff15d3ee80c9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48536725671",
-      "updatedAt": "2026-12-10T11:54:14.111Z",
+      "updatedAt": "2026-12-10T11:54:21.453Z",
       "commentId": 7583424900,
       "needsResume": true
     },
