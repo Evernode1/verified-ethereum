@@ -20,7 +20,31 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-519-94234e3d7964-10ff0d2b4960",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-505-2b2bbf1e224b-3dd845b2c379",
+            "points": "120",
+            "reason_excerpt": "The bounded dependency excerpt establishes simulation of the whole Rust verify_whir, including configuration derivation, induced weights and non-final levels. The downstream stacked-opening proof applies this exact artifact to the roots registered by commitStack, replacing an assumed WHIR contract with a proved implementation-to-specification relation. This is substantive reuse of a complete verifier component, beyond routine infrastructure. The evidence supports band2, not unusually strong band3 impact.",
+            "reason_hash": "5cd1b96c57cc08c1e946eda3ab9cee02a2a8fd521ed93925c63ee4bfd9ec9012"
+          },
+          {
+            "band": 1,
+            "id": "pr-492-389ecc368e84-6da4968b94f3",
+            "points": "60",
+            "reason_excerpt": "The bounded dependency excerpt establishes build_layout correspondence with upstream buildLayout, including failure behavior for the six row counts. The downstream calls this model in step 1 and applies its theorem to obtain layout correspondence and layout facts used in subsequent index obligations. This is useful structural infrastructure with broader downstream reach than an isolated call. Credit is conservatively limited to band1; it does not separately reward the underlying bus dependency or claim discovery of known mathematics.",
+            "reason_hash": "437010f41191aca1932b9d9a9286538ca8d8816547128add290100a326bbacb1"
+          }
+        ],
+        "reason": "Allocate three bands total: 120 points for the WHIR artifact and 60 for layout, entirely from the existing 180-point reserve. The Keccak and table-phase artifacts also have verified substantive proof-body use, but receive no allocation under the global ceiling; the selected artifacts have the strongest demonstrated combination of component scope and cross-step structural use. The excerpts describe distinct verifier components rather than duplicate statements, and show no circular attribution or merely artificial subdivision warranting rejection. No separate credit is assigned to their transiti"
+      },
       "dependencies": [
         "pr-430-d7dffe1a07c8-bbd429b2ef12",
         "pr-492-389ecc368e84-6da4968b94f3",
@@ -29,7 +53,7 @@
       ],
       "report": "reports/pr-519-94234e3d7964-10ff0d2b4960.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48597607081",
-      "updatedAt": "2026-12-10T18:00:19.274Z",
+      "updatedAt": "2026-12-10T18:00:27.314Z",
       "commentId": 7593003470,
       "needsResume": true
     },
