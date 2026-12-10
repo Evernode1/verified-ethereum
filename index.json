@@ -15,6 +15,23 @@
       "title": "leanVM indexMle interpolates the powers table: pinned indexMleFrom product formula and selector-point value gen^i",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "755",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "755",
+        "problem": "verified-ethereum",
+        "returned_points": "75",
+        "total_award_budgets": "144075",
+        "total_awarded": "143285",
+        "total_impact_points": "4359",
+        "total_initial_points": "138926",
+        "total_note_points": "11700",
+        "total_reserved_points": "790",
+        "total_returned_points": "24606",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-609-f6f270cbbbd3-358a3cc3d4bd.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48647694093",
-      "updatedAt": "2026-12-10T22:37:22.748Z",
+      "updatedAt": "2026-12-10T22:37:28.414Z",
       "commentId": 7600463449,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
