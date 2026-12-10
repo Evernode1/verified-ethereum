@@ -15,6 +15,23 @@
       "title": "leanVM announced layout and rate are Fiat-Shamir-independent, with exact acceptance characterization",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1175",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1175",
+        "problem": "verified-ethereum",
+        "returned_points": "175",
+        "total_award_budgets": "138850",
+        "total_awarded": "138155",
+        "total_impact_points": "3912",
+        "total_initial_points": "134243",
+        "total_note_points": "11700",
+        "total_reserved_points": "695",
+        "total_returned_points": "24103",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-588-4a928725d3af-4e2190c7c7ff.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48597607081",
-      "updatedAt": "2026-12-10T17:43:38.444Z",
+      "updatedAt": "2026-12-10T17:43:45.931Z",
       "commentId": 7593485215,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-592-91ae421c7cbe-72e86fb80ec1",
