@@ -15,13 +15,30 @@
       "title": "WOTS+C target-sum codewords are an antichain: two signatures at one leanXMSS/leanSPHINCS leaf reveal exactly the meet, excess below target",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "430",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "430",
+        "problem": "verified-ethereum",
+        "returned_points": "10",
+        "total_award_budgets": "141625",
+        "total_awarded": "140835",
+        "total_impact_points": "4235",
+        "total_initial_points": "136600",
+        "total_note_points": "11700",
+        "total_reserved_points": "790",
+        "total_returned_points": "24240",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-602-4e11a50d2305-5d7dd69e228f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48614122959",
-      "updatedAt": "2026-12-10T20:29:39.079Z",
+      "updatedAt": "2026-12-10T20:29:45.823Z",
       "commentId": 7597111487,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
