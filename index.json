@@ -20,14 +20,38 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-567-e2867016f4e4-4015dba6c795",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-137-c6e8fec5b37f-662891014bcd",
+            "points": "20",
+            "reason_excerpt": "Substantive reuse of a specialized implementation-correctness proof: the downstream product lemma explicitly rewrites with Cm.base_mul_correct, Cm.sb and Cm.fold_filter, then supplies a new arbitrary-offset fold invariant to reach the recursive product. This carries the masked integer multiplication verification into the complete inversion result. Replacing it would require re-establishing the nontrivial masked-product correctness argument, not merely importing standard field algebra. The award recognizes demonstrated proof reuse, not discovery of carry-less multiplication.",
+            "reason_hash": "9c9770eef0b305e40617d7253fb8c8ce3afd8281821a77cec3506193f2d49075"
+          },
+          {
+            "band": 1,
+            "id": "pr-515-f2760ecf93e9-fc3abf5f6f19",
+            "points": "10",
+            "reason_excerpt": "Useful endpoint infrastructure: after substituting the product equality, the downstream proof extracts the zero-high-word norm and exact inverse-word conclusions from ConcreteWire.result. These conclusions match the credited record's bounded claim and avoid rebuilding the concrete field-to-word connection. The demonstrated use is narrower than that record's full result: involution and encoding round trips are not used. A modest infrastructure award recognizes this endpoint transport without treating it as a second discovery or duplicating the masked-product bridge credit.",
+            "reason_hash": "f0d5348e044f447e2a9bf4cdb11d71c6b4cc7834a66ca5aca29e9713fe8b94c0"
+          }
+        ],
+        "reason": "The two dependencies supply distinct mathematical interfaces: masked multiplication correctness and exact inverse-word correctness. The downstream proof contributes the missing equivalence and propagates it through the multiplication schedule, so the evidence supports genuine composition rather than citation-only use, circular attribution or artificial duplication. Allocate three bands, totaling 30 points from the existing reserve. The 120-point upfront payout remains unchanged, the fixed total remains 150, and no recursive attribution is made."
+      },
       "dependencies": [
         "pr-137-c6e8fec5b37f-662891014bcd",
         "pr-515-f2760ecf93e9-fc3abf5f6f19"
       ],
       "report": "reports/pr-567-e2867016f4e4-4015dba6c795.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48502410360",
-      "updatedAt": "2026-12-10T08:44:01.786Z",
+      "updatedAt": "2026-12-10T08:44:08.664Z",
       "commentId": 7579618054,
       "needsResume": true
     },
