@@ -15,6 +15,23 @@
       "title": "leanVM's lazily sampled permutation is a uniform random permutation: runWithRandomPermutation = average over all π of a run against fixed π",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1920",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1920",
+        "problem": "verified-ethereum",
+        "returned_points": "320",
+        "total_award_budgets": "121800",
+        "total_awarded": "121195",
+        "total_impact_points": "3063",
+        "total_initial_points": "118132",
+        "total_note_points": "11700",
+        "total_reserved_points": "605",
+        "total_returned_points": "21632",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-509-2c29dfd80424-264e3524e2d9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48448885981",
-      "updatedAt": "2026-12-10T01:50:07.376Z",
+      "updatedAt": "2026-12-10T01:50:14.189Z",
       "commentId": 7571743802,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-515-f2760ecf93e9-fc3abf5f6f19",
