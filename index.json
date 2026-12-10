@@ -20,13 +20,30 @@
       "impactReserve": "240",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-563-42a69c80573c-e7301f53a6bc",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-545-e55a0011c60d-c2e0eb0f33e5",
+            "points": "160",
+            "reason_excerpt": "The earlier artifact proves the Rust Merkle tree builder agrees with imported buildTreeM. The downstream proof applies Mp.result in both commit and commit_ext, converting computed leaf digests into equality of every tree level. This supplies a substantive implementation-to-specification bridge, not merely an import or routine Merkle-tree fact. Replacing it would require reproving tree-builder conformance or weakening the downstream result to leaf digests.",
+            "reason_hash": "811ad1678bc560df67d15efe9b3a845927a54077051bdf52f335add5f5af591b"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 160 points from the existing 240-point reserve; return the remaining 80 points to the downstream contributor without changing the upfront payout. Verified use is supported by a specific mathematical role: the earlier tree-builder proof combines with newly established encoder and LeafHasher conformance to obtain complete commitments. The bounded earlier excerpt supports that role. No additional credit is assigned for its root or opening-serialization results, whose substantive use in this downstream theorem is not demonstrated. The evidence supports a reusable compo"
+      },
       "dependencies": [
         "pr-545-e55a0011c60d-c2e0eb0f33e5"
       ],
       "report": "reports/pr-563-42a69c80573c-e7301f53a6bc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48509233744",
-      "updatedAt": "2026-12-10T09:47:05.102Z",
+      "updatedAt": "2026-12-10T09:47:11.299Z",
       "commentId": 7581301638,
       "needsResume": true
     },
