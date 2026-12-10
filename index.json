@@ -15,6 +15,23 @@
       "title": "leanVM end statement StatementDigestBinds, proved over the imported LeanVmGuest: a node statement digest binds IV and statement up to a Keccak collision",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "43",
+        "initial_points": "5049",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5092",
+        "problem": "verified-ethereum",
+        "returned_points": "869",
+        "total_award_budgets": "135950",
+        "total_awarded": "135320",
+        "total_impact_points": "3850",
+        "total_initial_points": "131470",
+        "total_note_points": "11700",
+        "total_reserved_points": "630",
+        "total_returned_points": "23650",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-523-7c03c9738852-d6f7d7439274.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48554327222",
-      "updatedAt": "2026-12-10T13:32:31.673Z",
+      "updatedAt": "2026-12-10T13:32:37.925Z",
       "commentId": 7587247585,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
