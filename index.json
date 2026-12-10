@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Concrete leanVM extension-field inversion returns the exact two wire words",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-515-f2760ecf93e9-fc3abf5f6f19.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48441423948",
-      "updatedAt": "2026-12-10T01:24:53.361Z",
+      "updatedAt": "2026-12-10T01:24:59.409Z",
       "commentId": 7571157386,
       "needsResume": true
     },
