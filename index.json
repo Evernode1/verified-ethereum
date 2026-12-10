@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-575-56370741b360-7469beaccb8c",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-391-ff0054499c57-824cd2aa2acf",
+            "points": "31",
+            "reason_excerpt": "Verified proof-body reuse supplies two concrete endpoint identities: multilinear evaluation as a dot product with eqKernel identifies the initial hypercube sum with the batched true value, and evaluation of eqKernel identifies the terminal folded weight with batchedBytecodeWeight. These connections make the exact upper bound and attaining attack apply to the guest's actual test. This is useful but replaceable known multilinear infrastructure, not discovery of the exact error formula; the auxiliary list lemmas do not warrant separate credit.",
+            "reason_hash": "01c044b659e9b778d6f83ac54433d3236624f42ad72b3d744dd844d280ee3453"
+          }
+        ],
+        "reason": "Award one band for substantive infrastructure reuse. The evidence does not establish unusually strong impact or reuse beyond routine infrastructure warranting a higher band. No separate award is made for citations, imports, auxiliary lemmas, or overlapping uses of the same dependency; no circular attribution is evidenced. The allocation transfers 31 points from the existing 95-point reserve, returning the remaining 64 to the downstream contributor. The 380-point upfront payout and fixed 475-point total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-391-ff0054499c57-824cd2aa2acf"
       ],
       "report": "reports/pr-575-56370741b360-7469beaccb8c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48625504009",
-      "updatedAt": "2026-12-10T20:58:54.532Z",
+      "updatedAt": "2026-12-10T20:59:18.152Z",
       "commentId": 7599302855,
       "needsResume": true
     },
