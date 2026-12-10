@@ -15,6 +15,23 @@
       "title": "leanVM Rust prover Merkle tree, root and pruned opening (from_leaves, open) equal the imported buildTreeM, Tree.root and Tree.openingBytes, with no panic",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "669",
+        "initial_points": "7389",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "8058",
+        "problem": "verified-ethereum",
+        "returned_points": "709",
+        "total_award_budgets": "126625",
+        "total_awarded": "126200",
+        "total_impact_points": "3469",
+        "total_initial_points": "122731",
+        "total_note_points": "11700",
+        "total_reserved_points": "425",
+        "total_returned_points": "22371",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-545-e55a0011c60d-c2e0eb0f33e5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48475975216",
-      "updatedAt": "2026-12-10T05:51:55.477Z",
+      "updatedAt": "2026-12-10T05:52:01.325Z",
       "commentId": 7575577910,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-543-9bef7907e210-6c022bf55bb8",
