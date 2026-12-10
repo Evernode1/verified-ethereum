@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM WHIR: sparse transposed butterflies recover every retained query coefficient",
       "status": "credited",
-      "points": "180",
+      "points": "195",
       "walletTotalPoints": {
         "impact_points": "10",
         "initial_points": "2085",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "15",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-593-b404a988645a-42fb2723377c",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "30",
+        "returned_points": "15",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-593-b404a988645a-42fb2723377c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48610226191",
-      "updatedAt": "2026-12-10T19:50:01.667Z",
+      "updatedAt": "2026-12-10T19:50:08.469Z",
       "commentId": 7595349210,
       "needsResume": true
     },
