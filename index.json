@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-624-93cbb96316fe-bac71792f8d1",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 624,
+      "head": "93cbb96316fe30a54a6f0a2d96da6c0e42316d5b",
+      "wallet": "0x283094CaDEc3919f34718C5ec47691e5B5512646",
+      "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1",
+      "protocolCommit": "d650601451e51ac9cd04687b176544531d5d32d5",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Count exact WHIR glueLevel agreement at arbitrary positive stride",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "217",
+        "initial_points": "20732",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "20949",
+        "problem": "verified-ethereum",
+        "returned_points": "6392",
+        "total_award_budgets": "149900",
+        "total_awarded": "148970",
+        "total_impact_points": "4544",
+        "total_initial_points": "144426",
+        "total_note_points": "11700",
+        "total_reserved_points": "930",
+        "total_returned_points": "25446",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-624-93cbb96316fe-bac71792f8d1",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-568-4b92753d3f86-04a4d8431dcb",
+            "points": "31",
+            "reason_excerpt": "The downstream proof uses the first conjunct of StrideGlue.glueLevel_dyadic_stride_and_pair at dyadic exponent zero (stride one). This gives the equivalence between equal returned glueLevel .claim values and lambda = 0 or an evaluation of the residual polynomial difference at lambda. The use is verified in the proof body and supplies the verifier-specific bridge from the actual glueLevel to polynomial evaluation. It is a specialization of the earlier result: its Frobenius-preimage and dyadic root-counting parts are not used. The new arbitrary-stride work is the power-fiber count, the square-fr",
+            "reason_hash": "31402f19f521bb54952aca38e8dc68bf65e1b83c5ae0dd9fb32464abd432fe5c"
+          }
+        ],
+        "reason": "One eligible dependency, PR 568, is genuinely used in the proof body, so the use is not citation-only. The use is limited to its stride-one case, which gives the scalar-to-polynomial equivalence for glueLevel. The downstream contribution's novelty lies in new work: the power-map fibers, the gcd root count and the length bound. Band 1 is awarded and the remaining reserve is not spent. This treatment does not depend on wallet or account identity."
+      },
+      "dependencies": [
+        "pr-568-4b92753d3f86-04a4d8431dcb"
+      ],
+      "report": "reports/pr-624-93cbb96316fe-bac71792f8d1.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48690537414",
+      "updatedAt": "2026-12-11T03:23:33.292Z",
+      "commentId": 7606436251,
+      "needsResume": true
+    },
+    {
       "id": "pr-555-80c68ab414bf-27423f1f95f9",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -108,70 +172,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48689887418",
       "updatedAt": "2026-12-11T02:47:56.836Z",
       "commentId": 7513135898,
-      "needsResume": true
-    },
-    {
-      "id": "pr-624-93cbb96316fe-bac71792f8d1",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 624,
-      "head": "93cbb96316fe30a54a6f0a2d96da6c0e42316d5b",
-      "wallet": "0x283094CaDEc3919f34718C5ec47691e5B5512646",
-      "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1",
-      "protocolCommit": "d650601451e51ac9cd04687b176544531d5d32d5",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Count exact WHIR glueLevel agreement at arbitrary positive stride",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "217",
-        "initial_points": "20732",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "20949",
-        "problem": "verified-ethereum",
-        "returned_points": "6392",
-        "total_award_budgets": "149900",
-        "total_awarded": "148970",
-        "total_impact_points": "4544",
-        "total_initial_points": "144426",
-        "total_note_points": "11700",
-        "total_reserved_points": "930",
-        "total_returned_points": "25446",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-624-93cbb96316fe-bac71792f8d1",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-568-4b92753d3f86-04a4d8431dcb",
-            "points": "31",
-            "reason_excerpt": "The downstream proof uses the first conjunct of StrideGlue.glueLevel_dyadic_stride_and_pair at dyadic exponent zero (stride one). This gives the equivalence between equal returned glueLevel .claim values and lambda = 0 or an evaluation of the residual polynomial difference at lambda. The use is verified in the proof body and supplies the verifier-specific bridge from the actual glueLevel to polynomial evaluation. It is a specialization of the earlier result: its Frobenius-preimage and dyadic root-counting parts are not used. The new arbitrary-stride work is the power-fiber count, the square-fr",
-            "reason_hash": "31402f19f521bb54952aca38e8dc68bf65e1b83c5ae0dd9fb32464abd432fe5c"
-          }
-        ],
-        "reason": "One eligible dependency, PR 568, is genuinely used in the proof body, so the use is not citation-only. The use is limited to its stride-one case, which gives the scalar-to-polynomial equivalence for glueLevel. The downstream contribution's novelty lies in new work: the power-map fibers, the gcd root count and the length bound. Band 1 is awarded and the remaining reserve is not spent. This treatment does not depend on wallet or account identity."
-      },
-      "dependencies": [
-        "pr-568-4b92753d3f86-04a4d8431dcb"
-      ],
-      "report": "reports/pr-624-93cbb96316fe-bac71792f8d1.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48689887418",
-      "updatedAt": "2026-12-11T02:47:26.934Z",
-      "commentId": 7606436251,
       "needsResume": true
     },
     {
