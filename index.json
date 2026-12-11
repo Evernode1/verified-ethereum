@@ -15,6 +15,23 @@
       "title": "Exact aligned-cut composition of leanVM's pruned Merkle reader",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "310",
+        "initial_points": "21121",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "21431",
+        "problem": "verified-ethereum",
+        "returned_points": "6521",
+        "total_award_budgets": "153800",
+        "total_awarded": "152870",
+        "total_impact_points": "4698",
+        "total_initial_points": "148172",
+        "total_note_points": "11700",
+        "total_reserved_points": "930",
+        "total_returned_points": "26072",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-635-92859b914ab2-f970a43ac356.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48705908762",
-      "updatedAt": "2026-12-11T05:29:32.783Z",
+      "updatedAt": "2026-12-11T05:29:39.977Z",
       "commentId": 7608732288,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-562-b0f5f447c800-72d597041bf5",
