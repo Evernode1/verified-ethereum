@@ -15,6 +15,23 @@
       "title": "leanVM Layout Form.evaluate is the weighted monomial semantics: add/addScaled/sum distribute, const/col/prod evaluate to their monomials",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "905",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "905",
+        "problem": "verified-ethereum",
+        "returned_points": "105",
+        "total_award_budgets": "154425",
+        "total_awarded": "153495",
+        "total_impact_points": "4761",
+        "total_initial_points": "148734",
+        "total_note_points": "11700",
+        "total_reserved_points": "930",
+        "total_returned_points": "26134",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-634-f009871b244d-1a301f3c871d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48708088392",
-      "updatedAt": "2026-12-11T06:18:15.430Z",
+      "updatedAt": "2026-12-11T06:18:20.471Z",
       "commentId": 7609046178,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-564-4f11a45a7c74-4ec554799d08",
