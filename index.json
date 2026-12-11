@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Count exact WHIR glueLevel agreement at arbitrary positive stride",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-568-4b92753d3f86-04a4d8431dcb"
       ],
       "report": "reports/pr-624-93cbb96316fe-bac71792f8d1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48689887418",
-      "updatedAt": "2026-12-11T02:43:44.309Z",
+      "updatedAt": "2026-12-11T02:43:50.733Z",
       "commentId": 7606436251,
       "needsResume": true
     },
