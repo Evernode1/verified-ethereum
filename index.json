@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's sumcheck verifier has soundness error exactly 1 - (1 - (count-1)/2^128)^k: tight for every false claim, below the union bound (formal)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-554-5034056b26df-f8073d86bccf.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48689887418",
-      "updatedAt": "2026-12-11T02:54:09.618Z",
+      "updatedAt": "2026-12-11T02:54:16.165Z",
       "commentId": 7607466724,
       "needsResume": true
     },
