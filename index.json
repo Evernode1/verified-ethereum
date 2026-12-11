@@ -20,14 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-564-4f11a45a7c74-4ec554799d08",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
+            "points": "21",
+            "reason_excerpt": "Useful but replaceable infrastructure: the downstream proof substantively uses its adaptive-prover play semantics and round, acceptance, degree and agreement-counting lemmas to reason about uniform challenge tapes. This supports modest infrastructure impact, not discovery credit for known sumcheck mathematics. Credit is limited to these directly reused foundations, without duplicating the Keccak-specific contribution.",
+            "reason_hash": "db06adf71702fe135ee71220819a307bb63b3e0391d360f081ec536bc18b3a40"
+          },
+          {
+            "band": 2,
+            "id": "pr-500-edb99b5c3081-eb075a842ee0",
+            "points": "42",
+            "reason_excerpt": "Substantive, program-specific reuse beyond routine infrastructure: its run_layer decomposition, honest-polynomial identities, degree bounds, next_value and tape-composition lemmas support both the multiplicative upper bound and the explicit attack's execution. Its claimSum and outBit definitions also make the exact result directly comparable with the earlier union bound. Replacing this material would require rebuilding the Keccak-layer analysis, not merely changing notation. The new exact recursion, multiplicative composition and attaining attack remain downstream contributions.",
+            "reason_hash": "96f682dbdcf356ec1d2fa43c8a5128013fecbed0f69c1dc93b4d2220b675f3dc"
+          }
+        ],
+        "reason": "The verified proof-body uses are supported by concrete mathematical roles, not merely imports or citations. The awards distinguish general interactive-sumcheck infrastructure from Keccak-specific analysis and do not recursively credit shared foundations twice. The evidence supports neither artificial-splitting credit nor an unusually strong band3 award. Three bands allocate 63 points from the existing 65-point reserve; the remaining 2 return to the downstream contributor. The upfront 260-point payout and fixed 325-point total budget remain unchanged."
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9",
         "pr-500-edb99b5c3081-eb075a842ee0"
       ],
       "report": "reports/pr-564-4f11a45a7c74-4ec554799d08.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48705908762",
-      "updatedAt": "2026-12-11T05:44:39.842Z",
+      "updatedAt": "2026-12-11T05:44:48.810Z",
       "commentId": 7610834074,
       "needsResume": true
     },
