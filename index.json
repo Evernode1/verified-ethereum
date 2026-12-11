@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM's table phase has soundness error exactly 1 - (1-4/2^128)(1-3/2^128)^n, attained for every layout, below #445's (4+3n)/2^128 (formal)",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "74",
         "initial_points": "9855",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-562-b0f5f447c800-72d597041bf5",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-562-b0f5f447c800-72d597041bf5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48702749919",
-      "updatedAt": "2026-12-11T05:13:24.130Z",
+      "updatedAt": "2026-12-11T05:13:30.885Z",
       "commentId": 7609757924,
       "needsResume": true
     },
