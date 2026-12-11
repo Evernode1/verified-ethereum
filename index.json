@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-624-93cbb96316fe-bac71792f8d1",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-568-4b92753d3f86-04a4d8431dcb",
+            "points": "31",
+            "reason_excerpt": "The downstream proof uses the first conjunct of StrideGlue.glueLevel_dyadic_stride_and_pair at dyadic exponent zero (stride one). This gives the equivalence between equal returned glueLevel .claim values and lambda = 0 or an evaluation of the residual polynomial difference at lambda. The use is verified in the proof body and supplies the verifier-specific bridge from the actual glueLevel to polynomial evaluation. It is a specialization of the earlier result: its Frobenius-preimage and dyadic root-counting parts are not used. The new arbitrary-stride work is the power-fiber count, the square-fr",
+            "reason_hash": "31402f19f521bb54952aca38e8dc68bf65e1b83c5ae0dd9fb32464abd432fe5c"
+          }
+        ],
+        "reason": "One eligible dependency, PR 568, is genuinely used in the proof body, so the use is not citation-only. The use is limited to its stride-one case, which gives the scalar-to-polynomial equivalence for glueLevel. The downstream contribution's novelty lies in new work: the power-map fibers, the gcd root count and the length bound. Band 1 is awarded and the remaining reserve is not spent. This treatment does not depend on wallet or account identity."
+      },
       "dependencies": [
         "pr-568-4b92753d3f86-04a4d8431dcb"
       ],
       "report": "reports/pr-624-93cbb96316fe-bac71792f8d1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48689887418",
-      "updatedAt": "2026-12-11T02:46:57.600Z",
+      "updatedAt": "2026-12-11T02:47:05.093Z",
       "commentId": 7606436251,
       "needsResume": true
     },
