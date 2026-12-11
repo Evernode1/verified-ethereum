@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-630-6a5e96348b51-c351c1755532",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 630,
+      "head": "6a5e96348b51f593d5f32adf748b394d4aa56e7b",
+      "wallet": "0x9d5f347Cb0105739660A30DF167e93524E2EDb31",
+      "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1",
+      "protocolCommit": "d650601451e51ac9cd04687b176544531d5d32d5",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Remove the false source-write-once premise from leanVM PROPAGATE refinement",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "82",
+        "initial_points": "1048",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1130",
+        "problem": "verified-ethereum",
+        "returned_points": "108",
+        "total_award_budgets": "152675",
+        "total_awarded": "151700",
+        "total_impact_points": "4575",
+        "total_initial_points": "147125",
+        "total_note_points": "11700",
+        "total_reserved_points": "975",
+        "total_returned_points": "25925",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-630-6a5e96348b51-c351c1755532",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-619-03bbb466b2b2-56523f7d0d4e",
+            "points": "30",
+            "reason_excerpt": "The downstream theorem explicitly reuses #619's public definitions (Accepted, TraceEntry, BlockRow, Matches, offset) verbatim in its selected statement, and its proof splits on SourceWriteOnce: when the premise holds, it directly invokes #619's selected theorem; when it fails, it reuses #619's same trace model and semantic conclusion. The verified_dependencies record confirms proof_body_use of the exact #619 bundle hash a606500a5a55bac978975b7e0988b30df201ebc336c28b5f2726632e63b1f52e. This is substantive reuse beyond routine infrastructure: #619's accepted-trace vocabulary and block/final-Jump",
+            "reason_hash": "0118cb59c2697cb0cc6bf5508f1cd0332cd9d605addf376dc1400a9504558039"
+          }
+        ],
+        "reason": "Only pr-619-03bbb466b2b2-56523f7d0d4e is eligible and has verified proof_body_use in the downstream artifact. The downstream theorem's selected statement reuses #619's exact public definitions (Accepted, TraceEntry, BlockRow, Matches, offset) and the proof invokes #619's selected theorem in the SourceWriteOnce-holds branch while reusing its trace model and semantic conclusion in the other branch. This is a genuine strengthening (removing a false premise) rather than artificial splitting, circular attribution, or mere citation. Band2 is warranted for substantive reuse beyond routine infrastruct"
+      },
+      "dependencies": [
+        "pr-619-03bbb466b2b2-56523f7d0d4e"
+      ],
+      "report": "reports/pr-630-6a5e96348b51-c351c1755532.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48702749919",
+      "updatedAt": "2026-12-11T04:58:29.749Z",
+      "commentId": 7608267956,
+      "needsResume": true
+    },
+    {
       "id": "pr-562-b0f5f447c800-72d597041bf5",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -96,70 +160,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48702749919",
       "updatedAt": "2026-12-11T04:45:08.932Z",
       "commentId": 7513135898,
-      "needsResume": true
-    },
-    {
-      "id": "pr-630-6a5e96348b51-c351c1755532",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 630,
-      "head": "6a5e96348b51f593d5f32adf748b394d4aa56e7b",
-      "wallet": "0x9d5f347Cb0105739660A30DF167e93524E2EDb31",
-      "policy": "937054a9f8f6d216c5849d3384edb4d6dff1372f60576faa6ba59390caaa4ae1",
-      "protocolCommit": "d650601451e51ac9cd04687b176544531d5d32d5",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Remove the false source-write-once premise from leanVM PROPAGATE refinement",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "82",
-        "initial_points": "1048",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1130",
-        "problem": "verified-ethereum",
-        "returned_points": "108",
-        "total_award_budgets": "152675",
-        "total_awarded": "151700",
-        "total_impact_points": "4575",
-        "total_initial_points": "147125",
-        "total_note_points": "11700",
-        "total_reserved_points": "975",
-        "total_returned_points": "25925",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-630-6a5e96348b51-c351c1755532",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-619-03bbb466b2b2-56523f7d0d4e",
-            "points": "30",
-            "reason_excerpt": "The downstream theorem explicitly reuses #619's public definitions (Accepted, TraceEntry, BlockRow, Matches, offset) verbatim in its selected statement, and its proof splits on SourceWriteOnce: when the premise holds, it directly invokes #619's selected theorem; when it fails, it reuses #619's same trace model and semantic conclusion. The verified_dependencies record confirms proof_body_use of the exact #619 bundle hash a606500a5a55bac978975b7e0988b30df201ebc336c28b5f2726632e63b1f52e. This is substantive reuse beyond routine infrastructure: #619's accepted-trace vocabulary and block/final-Jump",
-            "reason_hash": "0118cb59c2697cb0cc6bf5508f1cd0332cd9d605addf376dc1400a9504558039"
-          }
-        ],
-        "reason": "Only pr-619-03bbb466b2b2-56523f7d0d4e is eligible and has verified proof_body_use in the downstream artifact. The downstream theorem's selected statement reuses #619's exact public definitions (Accepted, TraceEntry, BlockRow, Matches, offset) and the proof invokes #619's selected theorem in the SourceWriteOnce-holds branch while reusing its trace model and semantic conclusion in the other branch. This is a genuine strengthening (removing a false premise) rather than artificial splitting, circular attribution, or mere citation. Band2 is warranted for substantive reuse beyond routine infrastruct"
-      },
-      "dependencies": [
-        "pr-619-03bbb466b2b2-56523f7d0d4e"
-      ],
-      "report": "reports/pr-630-6a5e96348b51-c351c1755532.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48702749919",
-      "updatedAt": "2026-12-11T04:44:42.173Z",
-      "commentId": 7608267956,
       "needsResume": true
     },
     {
