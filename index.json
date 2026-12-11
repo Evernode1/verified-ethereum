@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-539-ac9762bd2659-c7286098748d",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-371-022aa377cedf-b5a3f1395f3c",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse of a specialized verifier bridge. The eligible record establishes that 'deferred verification with the canonical Fiat-Shamir bytecode IV and a BytecodeClaim.Holds certificate implies direct verification of the same proof and public input.' In the downstream child_direct proof, this exact artifact converts ChildrenProven's deferred acceptance and the child's holding fresh claim into verifyWith acceptance at keccakF1600; digest normalization then yields deployed leanVmVerifier acceptance. Removing it leaves the tree's claim propagation available but loses the direct-verifier co",
+            "reason_hash": "1855b0eed12f9086e785455b8364e494cb5028ca33e4f0a8708b9e8c5f108c0e"
+          }
+        ],
+        "reason": "Award two bands (30 points) for the demonstrated deferred-to-direct bridge, not for citation, import, identity, or the downstream tree induction itself. The evidence supports a distinct earlier mathematical component with a concrete role in the settled result; it does not indicate circular attribution, artificial splitting, or duplicate allocations. Its focused role does not establish unusually strong impact warranting band3. The remaining 15 reserve points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-371-022aa377cedf-b5a3f1395f3c"
       ],
       "report": "reports/pr-539-ac9762bd2659-c7286098748d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48666158997",
-      "updatedAt": "2026-12-11T01:02:25.860Z",
+      "updatedAt": "2026-12-11T01:02:32.309Z",
       "commentId": 7605119492,
       "needsResume": true
     },
