@@ -15,6 +15,23 @@
       "title": "One transposed pack cache preserves both sumchecks and all 64 messages of the leanVM Keccak input opening",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5490",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5490",
+        "problem": "verified-ethereum",
+        "returned_points": "970",
+        "total_award_budgets": "153475",
+        "total_awarded": "152450",
+        "total_impact_points": "4605",
+        "total_initial_points": "147845",
+        "total_note_points": "11700",
+        "total_reserved_points": "1025",
+        "total_returned_points": "26005",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-629-6ab8dd905bd4-c4758995316a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48702749919",
-      "updatedAt": "2026-12-11T05:11:14.703Z",
+      "updatedAt": "2026-12-11T05:11:20.606Z",
       "commentId": 7609330148,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-630-6a5e96348b51-c351c1755532",
