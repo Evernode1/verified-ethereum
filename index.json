@@ -15,6 +15,23 @@
       "title": "Exact verifier-claim discrepancy on the projected WHIR folding wire",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4940",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4940",
+        "problem": "verified-ethereum",
+        "returned_points": "860",
+        "total_award_budgets": "148800",
+        "total_awarded": "147870",
+        "total_impact_points": "4451",
+        "total_initial_points": "143419",
+        "total_note_points": "11700",
+        "total_reserved_points": "930",
+        "total_returned_points": "25319",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-618-47d378de76bc-e1a978baa65a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48672449144",
-      "updatedAt": "2026-12-11T01:36:43.622Z",
+      "updatedAt": "2026-12-11T01:36:49.825Z",
       "commentId": 7603983145,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-539-ac9762bd2659-c7286098748d",
