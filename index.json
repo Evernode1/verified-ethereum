@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Remove the false source-write-once premise from leanVM PROPAGATE refinement",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-619-03bbb466b2b2-56523f7d0d4e"
+      ],
       "report": "reports/pr-630-6a5e96348b51-c351c1755532.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48702749919",
-      "updatedAt": "2026-12-11T04:34:07.351Z",
+      "updatedAt": "2026-12-11T04:34:12.719Z",
       "commentId": 7608267956,
       "needsResume": true
     },
