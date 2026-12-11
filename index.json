@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-619-03bbb466b2b2-56523f7d0d4e",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-597-ab4204132336-5f7bdf68fb88",
+            "points": "62",
+            "reason_excerpt": "Substantive semantic reuse beyond routine infrastructure: R.refines invokes the earlier artifact's lowered_copy_basic_block_substitution after proving its PermittedFallthrough hypotheses for matched Rust rows. The earlier result supplies arbitrary-block execution equality, including success/failure behavior and final-Jump operand renaming; the downstream contribution supplies the distinct Rust-guard and source-write-once refinement. Replacing this dependency would require reconstructing that semantic argument, not merely replacing an import or standard lemma. The bounded dependency excerpt sup",
+            "reason_hash": "295bdeeecd4c98813eda946dc4750a590a119fc52f196a673d3a56711c738b60"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 62 points, from the downstream result's existing 95-point reserve. Return the remaining 33 points to the downstream contributor; the existing 380-point upfront payout remains unchanged. The award recognizes the demonstrated semantic kernel reuse, not citations, identity arrangements, or generic dependency claims. No recursive propagation or additional points are issued."
+      },
       "dependencies": [
         "pr-597-ab4204132336-5f7bdf68fb88"
       ],
       "report": "reports/pr-619-03bbb466b2b2-56523f7d0d4e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48665172865",
-      "updatedAt": "2026-12-11T00:24:19.192Z",
+      "updatedAt": "2026-12-11T00:24:26.109Z",
       "commentId": 7602955365,
       "needsResume": true
     },
