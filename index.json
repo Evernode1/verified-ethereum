@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-630-6a5e96348b51-c351c1755532",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-619-03bbb466b2b2-56523f7d0d4e",
+            "points": "30",
+            "reason_excerpt": "The downstream theorem explicitly reuses #619's public definitions (Accepted, TraceEntry, BlockRow, Matches, offset) verbatim in its selected statement, and its proof splits on SourceWriteOnce: when the premise holds, it directly invokes #619's selected theorem; when it fails, it reuses #619's same trace model and semantic conclusion. The verified_dependencies record confirms proof_body_use of the exact #619 bundle hash a606500a5a55bac978975b7e0988b30df201ebc336c28b5f2726632e63b1f52e. This is substantive reuse beyond routine infrastructure: #619's accepted-trace vocabulary and block/final-Jump",
+            "reason_hash": "0118cb59c2697cb0cc6bf5508f1cd0332cd9d605addf376dc1400a9504558039"
+          }
+        ],
+        "reason": "Only pr-619-03bbb466b2b2-56523f7d0d4e is eligible and has verified proof_body_use in the downstream artifact. The downstream theorem's selected statement reuses #619's exact public definitions (Accepted, TraceEntry, BlockRow, Matches, offset) and the proof invokes #619's selected theorem in the SourceWriteOnce-holds branch while reusing its trace model and semantic conclusion in the other branch. This is a genuine strengthening (removing a false premise) rather than artificial splitting, circular attribution, or mere citation. Band2 is warranted for substantive reuse beyond routine infrastruct"
+      },
       "dependencies": [
         "pr-619-03bbb466b2b2-56523f7d0d4e"
       ],
       "report": "reports/pr-630-6a5e96348b51-c351c1755532.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48702749919",
-      "updatedAt": "2026-12-11T04:44:18.369Z",
+      "updatedAt": "2026-12-11T04:44:24.278Z",
       "commentId": 7608267956,
       "needsResume": true
     },
