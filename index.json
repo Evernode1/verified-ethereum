@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM recursive aggregation tree: deferred bytecode claims hold and child proofs pass the direct verifier unless Keccak batching fails",
       "status": "credited",
-      "points": "180",
+      "points": "195",
       "walletTotalPoints": {
         "impact_points": "74",
         "initial_points": "8605",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "15",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-539-ac9762bd2659-c7286098748d",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "30",
+        "returned_points": "15",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-539-ac9762bd2659-c7286098748d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48666158997",
-      "updatedAt": "2026-12-11T01:19:38.092Z",
+      "updatedAt": "2026-12-11T01:19:44.948Z",
       "commentId": 7605119492,
       "needsResume": true
     },
