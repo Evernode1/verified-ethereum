@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Count exact WHIR glueLevel agreement at arbitrary positive stride",
       "status": "credited",
-      "points": "380",
+      "points": "444",
       "walletTotalPoints": {
         "impact_points": "217",
         "initial_points": "20732",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "64",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-624-93cbb96316fe-bac71792f8d1",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "31",
+        "returned_points": "64",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-624-93cbb96316fe-bac71792f8d1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48690537414",
-      "updatedAt": "2026-12-11T03:25:19.806Z",
+      "updatedAt": "2026-12-11T03:25:26.898Z",
       "commentId": 7606436251,
       "needsResume": true
     },
