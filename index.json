@@ -20,14 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-562-b0f5f447c800-72d597041bf5",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-445-9a67a8b2f84f-6f7ccbdfd915",
+            "points": "62",
+            "reason_excerpt": "Substantive table-specific reuse beyond routine infrastructure. The verified downstream proof uses xi_poly and coeffs_ne to obtain the degree-four batching discrepancy and its root bound, and cube_honest and lowDeg_of to connect the committed tables to the exact sumcheck calculation. These artifacts supply mathematical structure needed for the exact upper bound, not merely the earlier union-bound conclusion or a citation. Replacing them would require rebuilding the table-phase algebra. Credit excludes the downstream's new event correspondence and attaining violated-JUMP construction.",
+            "reason_hash": "bfea996edfdb3de0295bef9bc663b7d82ed1275e869be4dd23aea0a6251516bb"
+          },
+          {
+            "band": 1,
+            "id": "pr-427-de7aef3b10b2-8e66c36925f9",
+            "points": "31",
+            "reason_excerpt": "Useful but replaceable infrastructure. The downstream concretely uses play, cubeSum, LowDeg and Accepts, together with play_bind, play_sample, play_ret and play_grind, to execute the adaptive-prover interaction and count challenge tapes in the same model as the earlier table-phase bound. This supports modest infrastructure impact, not discovery credit for standard sumcheck mathematics or credit for the separate exact-sumcheck result.",
+            "reason_hash": "66eb08a68a8cf1c84f2cf77e3b27e7c121b64b4e7b8a4ec48d5cb5008428999a"
+          }
+        ],
+        "reason": "The evidence supports two distinct roles: substantive table-specific algebra and reusable execution/counting infrastructure. Their verified use is meaningful, but does not justify unusually strong impact or duplicate credit for the exact-sumcheck source. No artificial splitting or circular attribution is demonstrated by these roles. The three-band total transfers 93 points from the existing 95-point reserve; 2 points return to the downstream contributor. The 380-point upfront payout and fixed 475-point total remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9",
         "pr-445-9a67a8b2f84f-6f7ccbdfd915"
       ],
       "report": "reports/pr-562-b0f5f447c800-72d597041bf5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48702749919",
-      "updatedAt": "2026-12-11T04:57:46.664Z",
+      "updatedAt": "2026-12-11T04:57:54.000Z",
       "commentId": 7609757924,
       "needsResume": true
     },
