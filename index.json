@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The deployed leanVM Rust aggregate verifier (from_bytes, then verify) in upstream's AggregateSound: the reduction and the bound, on bytes",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-363-673d7a26d2d2-df4fcac8331d",
+        "pr-603-c0374bf0a607-921dcae5c866"
+      ],
       "report": "reports/pr-611-cca2cd044caa-2a87f2f8d527.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48666158997",
-      "updatedAt": "2026-12-11T01:05:41.206Z",
+      "updatedAt": "2026-12-11T01:05:46.792Z",
       "commentId": 7604958866,
       "needsResume": true
     },
