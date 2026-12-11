@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Keccak GKR layer has exact soundness error 1 - (1-46/q)(1-2/q)^k(1-3/q)^11(1-2/q): attained, strictly below the (2k+81)/q union bound (formal)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-564-4f11a45a7c74-4ec554799d08.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48705908762",
-      "updatedAt": "2026-12-11T05:36:23.377Z",
+      "updatedAt": "2026-12-11T05:36:30.698Z",
       "commentId": 7610834074,
       "needsResume": true
     },
