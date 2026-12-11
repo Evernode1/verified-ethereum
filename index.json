@@ -15,6 +15,23 @@
       "title": "leanVM Keccak GKR step 4: the stable prover's position_round equals the pinned Lean posRound",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "950",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "950",
+        "problem": "verified-ethereum",
+        "returned_points": "190",
+        "total_award_budgets": "149425",
+        "total_awarded": "148590",
+        "total_impact_points": "4544",
+        "total_initial_points": "144046",
+        "total_note_points": "11700",
+        "total_reserved_points": "835",
+        "total_returned_points": "25446",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-622-d074b7a24275-40677d3ef2d6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48676236982",
-      "updatedAt": "2026-12-11T02:02:48.841Z",
+      "updatedAt": "2026-12-11T02:02:55.856Z",
       "commentId": 7604476797,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-612-11af94188589-4207768f0c59",
