@@ -15,6 +15,23 @@
       "title": "Unused witness-stream entries preserve every successful leanVM executor run",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "147625",
+        "total_awarded": "146695",
+        "total_impact_points": "4359",
+        "total_initial_points": "142336",
+        "total_note_points": "11700",
+        "total_reserved_points": "930",
+        "total_returned_points": "25176",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-617-38f237ef14d1-66ae408ab27d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48666158997",
-      "updatedAt": "2026-12-11T00:44:53.598Z",
+      "updatedAt": "2026-12-11T00:44:59.279Z",
       "commentId": 7603133775,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
