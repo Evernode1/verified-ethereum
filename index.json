@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust Merkle commitment is binding: an accepted pruned multi-opening returns the committed paths, or a named pair of byte strings collides under Keccak",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-366-aa3ce3f8c5df-9ba12275c7f5",
+        "pr-563-42a69c80573c-e7301f53a6bc"
+      ],
       "report": "reports/pr-613-d8deab8cdf44-8845417a34ee.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48676236982",
-      "updatedAt": "2026-12-11T02:06:16.394Z",
+      "updatedAt": "2026-12-11T02:06:22.641Z",
       "commentId": 7607024211,
       "needsResume": true
     },
