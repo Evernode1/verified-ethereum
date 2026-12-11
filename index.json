@@ -15,6 +15,23 @@
       "title": "leanXMSS hints: Rust lean_xmss_hints equals pinned Lean xmssHints",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1575",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1575",
+        "problem": "verified-ethereum",
+        "returned_points": "315",
+        "total_award_budgets": "155050",
+        "total_awarded": "154120",
+        "total_impact_points": "4761",
+        "total_initial_points": "149359",
+        "total_note_points": "11700",
+        "total_reserved_points": "930",
+        "total_returned_points": "26259",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-636-2a35ef463283-b8cb8613d739.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48715302100",
-      "updatedAt": "2026-12-11T06:45:16.215Z",
+      "updatedAt": "2026-12-11T06:45:21.717Z",
       "commentId": 7610100311,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-632-50aefb3a60fd-7cef2d72647d",
