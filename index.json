@@ -15,6 +15,23 @@
       "title": "leanVM Rust field arithmetic (field.rs: clmul, reduce, and K's and E's product, square, inverse, Frobenius and pow) equals the imported BF64 and Ext",
       "status": "credited",
       "points": "900",
+      "walletTotalPoints": {
+        "impact_points": "1226",
+        "initial_points": "14126",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "15352",
+        "problem": "verified-ethereum",
+        "returned_points": "1526",
+        "total_award_budgets": "152075",
+        "total_awarded": "151145",
+        "total_impact_points": "4575",
+        "total_initial_points": "146570",
+        "total_note_points": "11700",
+        "total_reserved_points": "930",
+        "total_returned_points": "25850",
+        "transferable": false
+      },
       "awardBudget": "900",
       "initialPaid": "720",
       "impactReserve": "180",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-615-8b866803cc61-90ddc1a3ec9e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48690537414",
-      "updatedAt": "2026-12-11T03:47:17.907Z",
+      "updatedAt": "2026-12-11T03:47:25.393Z",
       "commentId": 7607782560,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-557-c45f2204d8db-1cff1691bb46",
