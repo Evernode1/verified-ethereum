@@ -15,6 +15,23 @@
       "title": "leanVM's bus product check has exact error n/q - (n-1)/q^2 on unequal multisets (Serre's bound), and padding rows reach the full N/q",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "74",
+        "initial_points": "9475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "9549",
+        "problem": "verified-ethereum",
+        "returned_points": "1555",
+        "total_award_budgets": "151175",
+        "total_awarded": "150245",
+        "total_impact_points": "4575",
+        "total_initial_points": "145670",
+        "total_note_points": "11700",
+        "total_reserved_points": "930",
+        "total_returned_points": "25670",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-557-c45f2204d8db-1cff1691bb46.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48690537414",
-      "updatedAt": "2026-12-11T03:36:54.039Z",
+      "updatedAt": "2026-12-11T03:36:59.378Z",
       "commentId": 7608544620,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-176-aa59f6ba410d-65b3345ef81c",
